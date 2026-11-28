@@ -1,3 +1,9 @@
+## 📅 28 November 2026
+
+- **[Stored XSS via deletion popup message that leads to privilege escalation](https://medium.com/@abdalla_M/stored-xss-via-deletion-popup-message-that-leads-to-privilege-escalation-cae98437dadd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 28 November 2026
+
+- **[TryHackMe What’s Your Name: From XSS to Full Account Takeover](https://medium.com/@ziy4d0x/tryhackme-whatisyourname-from-xss-to-full-account-takeover-3d50a2692f2b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 25 November 2026
 
 - **[When Self-XSS Isn’t Self: A $62,500 Meta Bug Through a Third-Party Payment Iframe](https://medium.com/@t4nv1/when-self-xss-isnt-self-a-62-500-meta-bug-through-a-third-party-payment-iframe-13d5d101e3e0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

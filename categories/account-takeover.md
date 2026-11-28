@@ -1,3 +1,6 @@
+## 📅 28 November 2026
+
+- **[TryHackMe What’s Your Name: From XSS to Full Account Takeover](https://medium.com/@ziy4d0x/tryhackme-whatisyourname-from-xss-to-full-account-takeover-3d50a2692f2b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 November 2026
 
 - **[The Delivery App That Told Strangers Where You Live: Anatomy of a Deep Link → WebView → JavaScript…](https://medium.com/@SilentN0va/the-delivery-app-that-told-strangers-where-you-live-anatomy-of-a-deep-link-webview-javascript-99ffd8021b8c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

@@ -1,5 +1,11 @@
 ## 📅 28 November 2026
 
+- **[Cacti Zero-Day Explained: Critical RCE Vulnerability Exploited via Guest Access!](https://medium.com/@pentesterclubpvtltd/cacti-zero-day-explained-critical-rce-vulnerability-exploited-via-guest-access-9af5b723aec8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 28 November 2026
+
+- **[TryHackMe Hammer: From Password Reset Bypass to RCE](https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 28 November 2026
+
 - **[P3 Weak Password Policy Enforcement Through Direct API Requests](https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 November 2026
 
