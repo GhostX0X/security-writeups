@@ -1,3 +1,6 @@
+## 📅 28 November 2026
+
+- **[Time-Based SQL Injection in Account Activation $X,XXX](https://medium.com/@Casper0X/time-based-sql-injection-in-account-activation-x-xxx-d92d44e4eab1?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 24 November 2026
 
 - **[Dari SQL Injection hingga Clickjacking: 10 Laboratorium Keamanan Web yang Kami Selesaikan](https://medium.com/@pandjisatrio49/dari-sql-injection-hingga-clickjacking-10-laboratorium-keamanan-web-yang-kami-selesaikan-874ca63dbd16?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

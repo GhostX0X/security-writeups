@@ -1,3 +1,9 @@
+## 📅 28 November 2026
+
+- **[P3 Weak Password Policy Enforcement Through Direct API Requests](https://medium.com/@akashmotkar001/p3-weak-password-policy-enforcement-through-direct-api-requests-4cd374df1f2d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 28 November 2026
+
+- **[WP2Shell: How Two Medium WordPress Bugs Became A Pre-Auth RCE](https://kd-200.medium.com/wp2shell-how-two-medium-wordpress-bugs-became-a-pre-auth-rce-bbee608c8897?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 25 November 2026
 
 - **[Remote Code Execution (RCE): Understanding One of the Most Critical Web Security Vulnerabilities |…](https://samadhanshimple.medium.com/remote-code-execution-rce-understanding-one-of-the-most-critical-web-security-vulnerabilities-0c49173aaba3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

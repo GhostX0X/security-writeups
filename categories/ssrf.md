@@ -1,3 +1,6 @@
+## 📅 28 November 2026
+
+- **[SSRF Attacks Explained: How to Make a Server Fetch What You Can’t](https://medium.com/@vigneshkumaroffsec/ssrf-attacks-explained-how-to-make-a-server-fetch-what-you-cant-1d33eeb7436b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 November 2026
 
 - **[P2 Server-Side Request Forgery (SSRF) Leading to Internal Network Resource Access](https://medium.com/@akashmotkar001/p2-server-side-request-forgery-ssrf-leading-to-internal-network-resource-access-7ab58789c6db?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
