@@ -1,3 +1,6 @@
+## 📅 29 November 2026
+
+- **[Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 November 2026
 
 - **[Time-Based SQL Injection in Account Activation $X,XXX](https://medium.com/@Casper0X/time-based-sql-injection-in-account-activation-x-xxx-d92d44e4eab1?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

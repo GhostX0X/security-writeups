@@ -1,3 +1,6 @@
+## 📅 29 November 2026
+
+- **[XSS via <base> Tag Injection — Bypassing Imperva WAF](https://medium.com/@sojitrahiren0/xss-via-base-tag-injection-bypassing-imperva-waf-b348a5226787?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 November 2026
 
 - **[Stored XSS via deletion popup message that leads to privilege escalation](https://medium.com/@abdalla_M/stored-xss-via-deletion-popup-message-that-leads-to-privilege-escalation-cae98437dadd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

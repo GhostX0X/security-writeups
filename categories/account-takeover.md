@@ -1,3 +1,9 @@
+## 📅 29 November 2026
+
+- **[Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 29 November 2026
+
+- **[The Invite Nobody Approved: Turning a Low-Severity Bug into Account Takeover](https://medium.com/@arshiashokoufezamir/the-invite-nobody-approved-turning-a-low-severity-bug-into-account-takeover-b8365d6b0fc8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 November 2026
 
 - **[TryHackMe What’s Your Name: From XSS to Full Account Takeover](https://medium.com/@ziy4d0x/tryhackme-whatisyourname-from-xss-to-full-account-takeover-3d50a2692f2b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

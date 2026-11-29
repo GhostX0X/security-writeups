@@ -1,3 +1,6 @@
+## 📅 29 November 2026
+
+- **[The $100 IDOR: One Missing Authorization Check in a Multi-Tenant App](https://medium.com/@yaliyanto97/the-100-idor-one-missing-authorization-check-in-a-multi-tenant-app-90eaa827ea9b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 26 November 2026
 
 - **[How I Found an Unauthenticated IDOR in a Pickup-Point Widget](https://medium.com/@salahezzat120/how-i-found-an-unauthenticated-idor-in-a-pickup-point-widget-a24f8cf8de2d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
