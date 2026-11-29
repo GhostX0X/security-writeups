@@ -1,3 +1,9 @@
+## 📅 29 November 2026
+
+- **[Open-Source AI Pentesting Tools Are Becoming the New Security Team](https://medium.com/@igigis/open-source-ai-pentesting-tools-are-becoming-the-new-security-team-65efd1725c6f?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 29 November 2026
+
+- **[Drupal 11.4.12 RCE Vulnerability: CVE-2026–132165 PoC & Exploit Analysis](https://medium.com/@pentesterclubpvtltd/drupal-11-4-12-rce-vulnerability-cve-2026-132165-poc-exploit-analysis-6730cd5fcfa3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 November 2026
 
 - **[Cacti Zero-Day Explained: Critical RCE Vulnerability Exploited via Guest Access!](https://medium.com/@pentesterclubpvtltd/cacti-zero-day-explained-critical-rce-vulnerability-exploited-via-guest-access-9af5b723aec8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
