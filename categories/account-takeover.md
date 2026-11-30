@@ -1,3 +1,9 @@
+## 📅 30 November 2026
+
+- **[Self-Service Permission Requests Versus Administrator-Assigned Access: Comparing Two Everyday…](https://medium.com/@4864cdfs/self-service-permission-requests-versus-administrator-assigned-access-comparing-two-everyday-e8691cd2a44f?source=rss------security-5)** _(Medium Security)_
+## 📅 30 November 2026
+
+- **[An Operator Behind the Agent: Entra ID Sign-Ins and Token Management](https://lalatenduswain.medium.com/an-operator-behind-the-agent-entra-id-sign-ins-and-token-management-8c78606cc73b?source=rss------security-5)** _(Medium Security)_
 ## 📅 29 November 2026
 
 - **[Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

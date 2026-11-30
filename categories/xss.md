@@ -1,3 +1,6 @@
+## 📅 30 November 2026
+
+- **[How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…](https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 November 2026
 
 - **[XSS via <base> Tag Injection — Bypassing Imperva WAF](https://medium.com/@sojitrahiren0/xss-via-base-tag-injection-bypassing-imperva-waf-b348a5226787?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
