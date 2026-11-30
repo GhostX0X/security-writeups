@@ -1,3 +1,6 @@
+## 📅 30 November 2026
+
+- **[My First $$ Bounty: An OAuth CSRF Vulnerability](https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 November 2026
 
 - **[GitHub OAuth Bypass: The $25K HEAD Request](https://masimshahzad.medium.com/github-oauth-bypass-the-25k-head-request-e9a666059615?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

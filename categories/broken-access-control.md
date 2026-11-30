@@ -1,3 +1,6 @@
+## 📅 30 November 2026
+
+- **[OWASP #1 Risk : A Beginner’s Guide to Broken Access Control](https://k03n.medium.com/owasp-1-risk-a-beginners-guide-to-broken-access-control-5ba623a22bb2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 November 2026
 
 - **[One Parameter, One Request: How I Bypassed Access Controls and Unlocked a Restricted AI Feature](https://infosecwriteups.com/one-parameter-one-request-how-i-bypassed-access-controls-and-unlocked-a-restricted-ai-feature-67bee6ef87d3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

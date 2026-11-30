@@ -1,3 +1,9 @@
+## 📅 30 November 2026
+
+- **[My First $$ Bounty: An OAuth CSRF Vulnerability](https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 30 November 2026
+
+- **[Session Fixation + CSRF Leading to Account Hijacking in ad.nl | Bug Bounty WriteUp](https://medium.com/@zwet2022/session-fixation-csrf-leading-to-account-hijacking-in-ad-nl-bug-bounty-writeup-963ab5118713?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 20 November 2026
 
 - **[I Found a CSRF Vulnerability by Analyzing Cookies: When Remember Me Authentication Became the Weak…](https://medium.com/@yOnly_/i-found-a-csrf-vulnerability-by-analyzing-cookies-when-remember-me-authentication-became-the-weak-02ef96bbdaed?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

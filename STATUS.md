@@ -1,8 +1,9 @@
 # 📊 Status
 
-Last updated: 2026-11-30 05:03:53.221194 UTC
+Last updated: 2026-11-30 17:44:59.137823 UTC
 
-- xss: 2
-- account-takeover: 3
-- rce: 2
-- recon: 1
+- xss: 1
+- csrf: 2
+- rce: 3
+- oauth: 1
+- broken-access-control: 1

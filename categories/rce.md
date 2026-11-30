@@ -1,3 +1,9 @@
+## 📅 30 November 2026
+
+- **[AI Attackers Are Targeting Salesforce Portals. Our Pentesting Agents Found the Same Paths First.](https://medium.com/reflectiz/ai-attackers-are-targeting-salesforce-portals-our-pentesting-agents-found-the-same-paths-first-bc5666a0a43f?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 30 November 2026
+
+- **[Intercepting Windows Desktop App Traffic with Burp Suite (Thick Client Pentesting Part 1)](https://medium.com/@adityasingh4180/intercepting-windows-desktop-app-traffic-with-burp-suite-thick-client-pentesting-part-1-e6fea3c4f2b5?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 November 2026
 
 - **[Open-Source AI Pentesting Tools Are Becoming the New Security Team](https://medium.com/@igigis/open-source-ai-pentesting-tools-are-becoming-the-new-security-team-65efd1725c6f?source=rss------pentesting-5)** _(Medium Pentesting)_
