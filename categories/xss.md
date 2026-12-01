@@ -1,3 +1,6 @@
+## 📅 01 December 2026
+
+- **[Apple Webcam Hack: The $100,500 Safari UXSS Chain](https://masimshahzad.medium.com/apple-webcam-hack-the-100-500-safari-uxss-chain-b3ae44b3f1e7?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 November 2026
 
 - **[How I Found a Critical Stored XSS on Royco, Proved On-Chain Fund Theft, and Got $0 After 4 Months…](https://medium.com/@w0lf3ense/how-i-found-a-critical-stored-xss-on-royco-proved-on-chain-fund-theft-and-got-0-after-4-months-0369d03bdc64?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

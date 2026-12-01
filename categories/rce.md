@@ -1,3 +1,6 @@
+## 📅 01 December 2026
+
+- **[Google Phone Number Leak: A $5,000 Brute-Force Bug](https://masimshahzad.medium.com/google-phone-number-leak-a-5-000-brute-force-bug-e11e860e7ce6?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 November 2026
 
 - **[AI Attackers Are Targeting Salesforce Portals. Our Pentesting Agents Found the Same Paths First.](https://medium.com/reflectiz/ai-attackers-are-targeting-salesforce-portals-our-pentesting-agents-found-the-same-paths-first-bc5666a0a43f?source=rss------pentesting-5)** _(Medium Pentesting)_

@@ -1,3 +1,15 @@
+## 📅 01 December 2026
+
+- **[One Tap, No Password: An Account Takeover Hiding in Three “Allow” Defaults](https://medium.com/@Blaze29/one-tap-no-password-an-account-takeover-hiding-in-three-allow-defaults-0f10223f5c11?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 01 December 2026
+
+- **[Penetration Testing Commoditizes Findings- Context Is the Real Differentiator](https://medium.com/@sharmahimanshu9980/penetration-testing-commoditizes-findings-context-is-the-real-differentiator-a06a6bb52c79?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 01 December 2026
+
+- **[ChatGPT Account Takeover: The Cache Rule That Kept Tokens](https://masimshahzad.medium.com/chatgpt-account-takeover-the-cache-rule-that-kept-tokens-1940de55a5cc?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 01 December 2026
+
+- **[One Tap, No Password: An Account Takeover Hiding in Three “Allow” Defaults](https://medium.com/@Blaze29/one-tap-no-password-an-account-takeover-hiding-in-three-allow-defaults-0f10223f5c11?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 November 2026
 
 - **[Self-Service Permission Requests Versus Administrator-Assigned Access: Comparing Two Everyday…](https://medium.com/@4864cdfs/self-service-permission-requests-versus-administrator-assigned-access-comparing-two-everyday-e8691cd2a44f?source=rss------security-5)** _(Medium Security)_
