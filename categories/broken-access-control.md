@@ -1,3 +1,6 @@
+## 📅 01 December 2026
+
+- **[Broken Access Control — How Authorisation Flaws Happen](https://medium.com/@guilhermefleite14/broken-access-control-how-authorisation-flaws-happen-6e0a0d563992?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 30 November 2026
 
 - **[OWASP #1 Risk : A Beginner’s Guide to Broken Access Control](https://k03n.medium.com/owasp-1-risk-a-beginners-guide-to-broken-access-control-5ba623a22bb2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

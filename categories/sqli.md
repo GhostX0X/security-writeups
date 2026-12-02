@@ -1,3 +1,6 @@
+## 📅 02 December 2026
+
+- **[TSA SQL Injection: Fake Crew Could Skip Security](https://masimshahzad.medium.com/tsa-sql-injection-fake-crew-could-skip-security-b4c649b83ca0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 November 2026
 
 - **[Critical NoSQL Injection in Password Reset endpoint leading to Full ATO](https://medium.com/@imaakarsh21/critical-nosql-injection-in-password-reset-endpoint-leading-to-full-ato-66e44b6fcb05?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

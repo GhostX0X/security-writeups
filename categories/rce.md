@@ -1,5 +1,11 @@
 ## 📅 01 December 2026
 
+- **[TryHackMe — Flatline: FreeSWITCH RCE to a Writable SYSTEM Service](https://meetcyber.net/tryhackme-flatline-freeswitch-rce-to-a-writable-system-service-e582adee2cb3?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 02 December 2026
+
+- **[Three Roles Allowed, Zero Enforced: Hijacking a Launcher’s Login Flow](https://infosecwriteups.com/three-roles-allowed-zero-enforced-hijacking-a-launchers-login-flow-5a58b9ed1d9c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 01 December 2026
+
 - **[Google Phone Number Leak: A $5,000 Brute-Force Bug](https://masimshahzad.medium.com/google-phone-number-leak-a-5-000-brute-force-bug-e11e860e7ce6?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 November 2026
 

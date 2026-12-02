@@ -1,3 +1,9 @@
+## 📅 02 December 2026
+
+- **[Facebook OAuth Bug: The $55,000 Token Leak](https://masimshahzad.medium.com/facebook-oauth-bug-the-55-000-token-leak-b45ed0d6d2c4?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 02 December 2026
+
+- **[MCP Server Security Best Practices & OAuth Guide (2026 Data)](https://medium.com/code-your-own-path/mcp-server-security-best-practices-oauth-guide-2026-data-db60608df25e?source=rss------security-5)** _(Medium Security)_
 ## 📅 30 November 2026
 
 - **[My First $$ Bounty: An OAuth CSRF Vulnerability](https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

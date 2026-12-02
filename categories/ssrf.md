@@ -1,3 +1,6 @@
+## 📅 02 December 2026
+
+- **[SSRF Isn’t Just Another Bug — It’s a Direct Path to Cloud Takeover](https://medium.com/@psaibtech/ssrf-isnt-just-another-bug-it-s-a-direct-path-to-cloud-takeover-ba192e4adf75?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 November 2026
 
 - **[SSRF Attacks Explained: How to Make a Server Fetch What You Can’t](https://medium.com/@vigneshkumaroffsec/ssrf-attacks-explained-how-to-make-a-server-fetch-what-you-cant-1d33eeb7436b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
