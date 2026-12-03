@@ -1,3 +1,6 @@
+## 📅 03 December 2026
+
+- **[Holiday Lock-Up Checklist for Commercial Buildings: Access Control Schedules, Alerts and Reopening](https://medium.com/@sherina_7851/holiday-lock-up-checklist-for-commercial-buildings-access-control-schedules-alerts-and-reopening-21175b321463?source=rss------security-5)** _(Medium Security)_
 ## 📅 01 December 2026
 
 - **[Broken Access Control — How Authorisation Flaws Happen](https://medium.com/@guilhermefleite14/broken-access-control-how-authorisation-flaws-happen-6e0a0d563992?source=rss------pentesting-5)** _(Medium Pentesting)_

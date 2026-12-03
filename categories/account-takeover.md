@@ -1,3 +1,6 @@
+## 📅 03 December 2026
+
+- **[La puerta de servicio que dejaste abierta: Actuator en producción con Spring Boot 4](https://medium.com/@alberto.haboba/la-puerta-de-servicio-que-dejaste-abierta-actuator-en-producci%C3%B3n-con-spring-boot-4-12149f65e85c?source=rss------security-5)** _(Medium Security)_
 ## 📅 01 December 2026
 
 - **[One Tap, No Password: An Account Takeover Hiding in Three “Allow” Defaults](https://medium.com/@Blaze29/one-tap-no-password-an-account-takeover-hiding-in-three-allow-defaults-0f10223f5c11?source=rss------pentesting-5)** _(Medium Pentesting)_

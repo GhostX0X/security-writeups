@@ -1,3 +1,9 @@
+## 📅 03 December 2026
+
+- **[When CORS and XSS Meet: Bypassing SameSite Cookies Through Subdomain Trust](https://medium.com/@kacper.sec/when-cors-and-xss-meet-bypassing-samesite-cookies-through-subdomain-trust-61dc7f0e769d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 03 December 2026
+
+- **[Trojan PDF Uploads Leads To Stored XSS](https://wadaa.medium.com/trojan-pdf-uploads-leads-to-stored-xss-3bdb14fefbac?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 01 December 2026
 
 - **[Apple Webcam Hack: The $100,500 Safari UXSS Chain](https://masimshahzad.medium.com/apple-webcam-hack-the-100-500-safari-uxss-chain-b3ae44b3f1e7?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
