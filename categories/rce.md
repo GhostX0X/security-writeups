@@ -1,3 +1,6 @@
+## 📅 04 December 2026
+
+- **[Decoding Strix: The Open-Source AI Pentesting Agent](https://medium.com/@ravichandranjothi342001/decoding-strix-the-open-source-ai-pentesting-agent-1247849e0f24?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 01 December 2026
 
 - **[TryHackMe — Flatline: FreeSWITCH RCE to a Writable SYSTEM Service](https://meetcyber.net/tryhackme-flatline-freeswitch-rce-to-a-writable-system-service-e582adee2cb3?source=rss------pentesting-5)** _(Medium Pentesting)_

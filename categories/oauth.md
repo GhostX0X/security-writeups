@@ -1,3 +1,6 @@
+## 📅 04 December 2026
+
+- **[nOAuth: Account Takeover via Microsoft’s Email Claim](https://masimshahzad.medium.com/noauth-account-takeover-via-microsofts-email-claim-74129ed2ae46?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 02 December 2026
 
 - **[Facebook OAuth Bug: The $55,000 Token Leak](https://masimshahzad.medium.com/facebook-oauth-bug-the-55-000-token-leak-b45ed0d6d2c4?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

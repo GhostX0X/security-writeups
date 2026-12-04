@@ -1,3 +1,6 @@
+## 📅 04 December 2026
+
+- **[JavaScript Recon for Bug Bounty: From Hidden Endpoints to Exploitable Vulnerabilities](https://osintteam.blog/javascript-recon-for-bug-bounty-from-hidden-endpoints-to-exploitable-vulnerabilities-0cd0eaacc2bf?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 November 2026
 
 - **[Kioptrix Level 1 — From Reconnaissance to Root](https://medium.com/@nouryounes045/kioptrix-level-1-from-reconnaissance-to-root-80a67ad6ea40?source=rss------pentesting-5)** _(Medium Pentesting)_

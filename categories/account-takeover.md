@@ -1,3 +1,9 @@
+## 📅 04 December 2026
+
+- **[I Changed One Word From “true” to “false” and Skipped the Mandatory Password Reset](https://medium.com/@vigneshkumaroffsec/i-changed-one-word-from-true-to-false-and-skipped-the-mandatory-password-reset-2a04187089d8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 04 December 2026
+
+- **[nOAuth: Account Takeover via Microsoft’s Email Claim](https://masimshahzad.medium.com/noauth-account-takeover-via-microsofts-email-claim-74129ed2ae46?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 03 December 2026
 
 - **[La puerta de servicio que dejaste abierta: Actuator en producción con Spring Boot 4](https://medium.com/@alberto.haboba/la-puerta-de-servicio-que-dejaste-abierta-actuator-en-producci%C3%B3n-con-spring-boot-4-12149f65e85c?source=rss------security-5)** _(Medium Security)_
