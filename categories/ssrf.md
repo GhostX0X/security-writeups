@@ -1,3 +1,6 @@
+## 📅 04 December 2026
+
+- **[Where SSRF Defenses Break: Parser Differentials, Redirects and Blind Exploitation](https://medium.com/@priyaagitaa/where-ssrf-defenses-break-parser-differentials-redirects-and-blind-exploitation-72518031161d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 02 December 2026
 
 - **[SSRF Isn’t Just Another Bug — It’s a Direct Path to Cloud Takeover](https://medium.com/@psaibtech/ssrf-isnt-just-another-bug-it-s-a-direct-path-to-cloud-takeover-ba192e4adf75?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
