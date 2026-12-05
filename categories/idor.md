@@ -1,3 +1,6 @@
+## 📅 05 December 2026
+
+- **[IDOR in Report Download Functionality](https://medium.com/@learngrid/idor-in-report-download-functionality-5cc1024b4b9f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 November 2026
 
 - **[The $100 IDOR: One Missing Authorization Check in a Multi-Tenant App](https://medium.com/@yaliyanto97/the-100-idor-one-missing-authorization-check-in-a-multi-tenant-app-90eaa827ea9b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

@@ -1,3 +1,6 @@
+## 📅 05 December 2026
+
+- **[How Oracle Secures Data Access at the Source to Build AI Trust](https://sanjmo.medium.com/how-oracle-secures-data-access-at-the-source-to-build-ai-trust-5754e038fc5d?source=rss------security-5)** _(Medium Security)_
 ## 📅 04 December 2026
 
 - **[Decoding Strix: The Open-Source AI Pentesting Agent](https://medium.com/@ravichandranjothi342001/decoding-strix-the-open-source-ai-pentesting-agent-1247849e0f24?source=rss------pentesting-5)** _(Medium Pentesting)_

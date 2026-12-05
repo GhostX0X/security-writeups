@@ -1,3 +1,6 @@
+## 📅 05 December 2026
+
+- **[Lab #6 SQL injection UNION attack, retrieving multiple values in a single column](https://m-abdullah-lab.medium.com/lab-6-sql-injection-union-attack-retrieving-multiple-values-in-a-single-column-a0547f77c89d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 02 December 2026
 
 - **[TSA SQL Injection: Fake Crew Could Skip Security](https://masimshahzad.medium.com/tsa-sql-injection-fake-crew-could-skip-security-b4c649b83ca0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

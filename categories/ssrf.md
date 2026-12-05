@@ -1,3 +1,9 @@
+## 📅 05 December 2026
+
+- **[Range-Header TOCTOU: How One HTTP Header Difference Bypassed a Cloud SSRF Validator](https://medium.com/@gemsabdul/range-header-toctou-how-one-http-header-difference-bypassed-a-cloud-ssrf-validator-79b135e61b93?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 05 December 2026
+
+- **[The Redirect Loop That Makes Blind SSRF Talk](https://kd-200.medium.com/the-redirect-loop-that-makes-blind-ssrf-talk-6f4ad777aaed?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 04 December 2026
 
 - **[Where SSRF Defenses Break: Parser Differentials, Redirects and Blind Exploitation](https://medium.com/@priyaagitaa/where-ssrf-defenses-break-parser-differentials-redirects-and-blind-exploitation-72518031161d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

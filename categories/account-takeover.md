@@ -1,3 +1,15 @@
+## 📅 05 December 2026
+
+- **[A Story of Zero-click Complete Account Takeover Via Response Manipulation](https://medium.com/@kaivalyagurav8291/a-story-of-zero-click-complete-account-takeover-via-response-manipulation-7781da0fd041?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 05 December 2026
+
+- **[Beyond the Alert Box: From Stored XSS to Account Takeover Through Session Fixation](https://medium.com/@hikmatnoun14/beyond-the-alert-box-from-stored-xss-to-account-takeover-through-session-fixation-2d86cde94a54?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 05 December 2026
+
+- **[Range-Header TOCTOU: How One HTTP Header Difference Bypassed a Cloud SSRF Validator](https://medium.com/@gemsabdul/range-header-toctou-how-one-http-header-difference-bypassed-a-cloud-ssrf-validator-79b135e61b93?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 05 December 2026
+
+- **[How to Become a Licensed CCTV Operator in Manchester (2026 Guide)](https://medium.com/@media_24568/how-to-become-a-licensed-cctv-operator-in-manchester-2026-guide-082adecf1d8a?source=rss------security-5)** _(Medium Security)_
 ## 📅 04 December 2026
 
 - **[I Changed One Word From “true” to “false” and Skipped the Mandatory Password Reset](https://medium.com/@vigneshkumaroffsec/i-changed-one-word-from-true-to-false-and-skipped-the-mandatory-password-reset-2a04187089d8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

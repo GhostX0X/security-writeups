@@ -1,3 +1,6 @@
+## 📅 05 December 2026
+
+- **[Beyond the Alert Box: From Stored XSS to Account Takeover Through Session Fixation](https://medium.com/@hikmatnoun14/beyond-the-alert-box-from-stored-xss-to-account-takeover-through-session-fixation-2d86cde94a54?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 03 December 2026
 
 - **[When CORS and XSS Meet: Bypassing SameSite Cookies Through Subdomain Trust](https://medium.com/@kacper.sec/when-cors-and-xss-meet-bypassing-samesite-cookies-through-subdomain-trust-61dc7f0e769d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
