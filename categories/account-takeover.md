@@ -1,5 +1,8 @@
 ## 📅 05 December 2026
 
+- **[Account Takeover: When a Password Reset Trusts the Wrong Field](https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 05 December 2026
+
 - **[A Story of Zero-click Complete Account Takeover Via Response Manipulation](https://medium.com/@kaivalyagurav8291/a-story-of-zero-click-complete-account-takeover-via-response-manipulation-7781da0fd041?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 05 December 2026
 

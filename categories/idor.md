@@ -1,5 +1,8 @@
 ## 📅 05 December 2026
 
+- **[IDOR Vulnerability Explained: Insecure Direct Object References — PortSwigger Lab Walkthrough](https://medium.com/@majid.404.pk/idor-vulnerability-explained-insecure-direct-object-references-portswigger-lab-walkthrough-c381b934eb5d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 05 December 2026
+
 - **[IDOR in Report Download Functionality](https://medium.com/@learngrid/idor-in-report-download-functionality-5cc1024b4b9f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 November 2026
 

@@ -1,3 +1,6 @@
+## 📅 05 December 2026
+
+- **[When Notification Preferences Became an Access Control Problem](https://medium.com/@marwanmedhat0001/when-notification-preferences-became-an-access-control-problem-938f042a7840?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 03 December 2026
 
 - **[Holiday Lock-Up Checklist for Commercial Buildings: Access Control Schedules, Alerts and Reopening](https://medium.com/@sherina_7851/holiday-lock-up-checklist-for-commercial-buildings-access-control-schedules-alerts-and-reopening-21175b321463?source=rss------security-5)** _(Medium Security)_
