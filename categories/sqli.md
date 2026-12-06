@@ -1,5 +1,8 @@
 ## 📅 06 December 2026
 
+- **[Lab #7 SQL injection UNION attack, querying the database type and version on Oracle](https://m-abdullah-lab.medium.com/lab-7-sql-injection-union-attack-querying-the-database-type-and-version-on-oracle-ec9388e84223?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 06 December 2026
+
 - **[Beyond the Payload: Identifying and Validating SQL Injection Using Burp Suite](https://medium.com/@ahilya_Cyber/beyond-the-payload-identifying-and-validating-sql-injection-using-burp-suite-ab546d5fef41?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 06 December 2026
 

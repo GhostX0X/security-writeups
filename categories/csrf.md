@@ -1,3 +1,6 @@
+## 📅 06 December 2026
+
+- **[Creating Admin API Tokens Through CSRF](https://1yz02.medium.com/creating-admin-api-tokens-through-csrf-1512ab2d530b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 November 2026
 
 - **[My First $$ Bounty: An OAuth CSRF Vulnerability](https://medium.com/@tanjimul_islam/my-first-bounty-an-oauth-csrf-vulnerability-ec918bd3a86d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
