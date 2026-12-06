@@ -1,3 +1,9 @@
+## 📅 06 December 2026
+
+- **[Beyond the Payload: Identifying and Validating SQL Injection Using Burp Suite](https://medium.com/@ahilya_Cyber/beyond-the-payload-identifying-and-validating-sql-injection-using-burp-suite-ab546d5fef41?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 06 December 2026
+
+- **[SQL Injection di Portal Pajak Nganjuk: Saat Satu Kolom NOP Membuka 55.479 Data Wajib Pajak](https://medium.com/@galangrevolusi35/sql-injection-di-portal-pajak-nganjuk-saat-satu-kolom-nop-membuka-55-479-data-wajib-pajak-3d63875d4b4f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 05 December 2026
 
 - **[Lab #6 SQL injection UNION attack, retrieving multiple values in a single column](https://m-abdullah-lab.medium.com/lab-6-sql-injection-union-attack-retrieving-multiple-values-in-a-single-column-a0547f77c89d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
