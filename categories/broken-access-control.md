@@ -1,3 +1,6 @@
+## 📅 06 December 2026
+
+- **[IDOR and Broken Access Control: A Complete Guide for Bug Bounty Hunters | By Samadhan Shimple](https://samadhanshimple.medium.com/idor-and-broken-access-control-a-complete-guide-for-bug-bounty-hunters-by-samadhan-shimple-8e4e7c16cb70?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 05 December 2026
 
 - **[When Notification Preferences Became an Access Control Problem](https://medium.com/@marwanmedhat0001/when-notification-preferences-became-an-access-control-problem-938f042a7840?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

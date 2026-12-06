@@ -1,3 +1,6 @@
+## 📅 06 December 2026
+
+- **[IDOR and Broken Access Control: A Complete Guide for Bug Bounty Hunters | By Samadhan Shimple](https://samadhanshimple.medium.com/idor-and-broken-access-control-a-complete-guide-for-bug-bounty-hunters-by-samadhan-shimple-8e4e7c16cb70?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 05 December 2026
 
 - **[IDOR Vulnerability Explained: Insecure Direct Object References — PortSwigger Lab Walkthrough](https://medium.com/@majid.404.pk/idor-vulnerability-explained-insecure-direct-object-references-portswigger-lab-walkthrough-c381b934eb5d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

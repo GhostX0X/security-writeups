@@ -1,3 +1,9 @@
+## 📅 06 December 2026
+
+- **[5 Open-Source GitHub Repos for AI Pentesting and Security Automation](https://medium.com/coding-nexus/5-open-source-github-repos-for-ai-pentesting-and-security-automation-d7ab533888e7?source=rss------security-5)** _(Medium Security)_
+## 📅 06 December 2026
+
+- **[Why Your AI Agent Shouldn’t Inherit Your Salesforce Login](https://medium.com/@vbanpel/why-your-ai-agent-shouldnt-inherit-your-salesforce-login-3897300e9eb5?source=rss------security-5)** _(Medium Security)_
 ## 📅 05 December 2026
 
 - **[How Oracle Secures Data Access at the Source to Build AI Trust](https://sanjmo.medium.com/how-oracle-secures-data-access-at-the-source-to-build-ai-trust-5754e038fc5d?source=rss------security-5)** _(Medium Security)_
