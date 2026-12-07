@@ -1,3 +1,6 @@
+## 📅 07 December 2026
+
+- **[OAuth Account Hijacking: The Dirty Dancing Token Leak](https://masimshahzad.medium.com/oauth-account-hijacking-the-dirty-dancing-token-leak-ef718c358d9a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 04 December 2026
 
 - **[nOAuth: Account Takeover via Microsoft’s Email Claim](https://masimshahzad.medium.com/noauth-account-takeover-via-microsofts-email-claim-74129ed2ae46?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
