@@ -1,3 +1,9 @@
+## 📅 07 December 2026
+
+- **[How I Pulled Off a Zero-Click Account Takeover on a $150M Website](https://medium.com/@dreadpacket/how-i-pulled-off-a-zero-click-account-takeover-on-a-150m-website-f36e890a216b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 07 December 2026
+
+- **[How i found mass zero click ATO](https://medium.com/@hadytobeeeee/how-i-found-mass-zero-click-ato-845dbae6e39a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 05 December 2026
 
 - **[Account Takeover: When a Password Reset Trusts the Wrong Field](https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

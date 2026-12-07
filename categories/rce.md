@@ -1,3 +1,12 @@
+## 📅 07 December 2026
+
+- **[What Should an E‑Commerce Pentest Cover?](https://medium.com/reflectiz/what-should-an-e-commerce-pentest-cover-d63582806c5c?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 07 December 2026
+
+- **[File Upload Bypass to Remote Code Execution (RCE) DREADPACKET](https://medium.com/@dreadpacket/file-upload-bypass-to-remote-code-execution-rce-dreadpacket-d8f7d3c8c3b6?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 07 December 2026
+
+- **[Google CASA Tier 2 & Salesforce AppExchange Security Review: The 2027 Developer Pre-Audit Checklist](https://medium.com/@abhishek_86610/google-casa-tier-2-salesforce-appexchange-security-review-the-2027-developer-pre-audit-checklist-1d480d4ebe67?source=rss------security-5)** _(Medium Security)_
 ## 📅 06 December 2026
 
 - **[5 Open-Source GitHub Repos for AI Pentesting and Security Automation](https://medium.com/coding-nexus/5-open-source-github-repos-for-ai-pentesting-and-security-automation-d7ab533888e7?source=rss------security-5)** _(Medium Security)_

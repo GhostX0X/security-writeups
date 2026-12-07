@@ -1,3 +1,6 @@
+## 📅 07 December 2026
+
+- **[IDOR Vulnerability: User ID Controlled by Request Parameter — PortSwigger Lab Walkthrough](https://medium.com/@majid.404.pk/idor-vulnerability-user-id-controlled-by-request-parameter-portswigger-lab-walkthrough-bdbe0bb8d2a0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 06 December 2026
 
 - **[IDOR and Broken Access Control: A Complete Guide for Bug Bounty Hunters | By Samadhan Shimple](https://samadhanshimple.medium.com/idor-and-broken-access-control-a-complete-guide-for-bug-bounty-hunters-by-samadhan-shimple-8e4e7c16cb70?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

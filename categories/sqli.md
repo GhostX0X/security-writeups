@@ -1,3 +1,6 @@
+## 📅 07 December 2026
+
+- **[SQL Injection in a Windows Application Exposing Millions of Records](https://medium.com/@dreadpacket/sql-injection-in-a-windows-application-exposing-millions-of-records-3814dda58b27?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 06 December 2026
 
 - **[Lab #7 SQL injection UNION attack, querying the database type and version on Oracle](https://m-abdullah-lab.medium.com/lab-7-sql-injection-union-attack-querying-the-database-type-and-version-on-oracle-ec9388e84223?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

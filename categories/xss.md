@@ -1,3 +1,12 @@
+## 📅 07 December 2026
+
+- **[DOM-Based XSS in AngularJS LAB EN](https://medium.com/@daboss7er/dom-xss-angularjs-expression-lab-en-f5f0986d064f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 07 December 2026
+
+- **[DOM-Based XSS in AngularJS Expression LAB AR](https://medium.com/@daboss7er/dom-based-xss-in-angularjs-expression-lab-ar-d5cd258d9f2b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 07 December 2026
+
+- **[XSS Hunting: How to Discover and Report Cross-Site Scripting Vulnerabilities | By Samadhan Shimple](https://samadhanshimple.medium.com/xss-hunting-how-to-discover-and-report-cross-site-scripting-vulnerabilities-by-samadhan-shimple-3003b0817039?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 05 December 2026
 
 - **[Beyond the Alert Box: From Stored XSS to Account Takeover Through Session Fixation](https://medium.com/@hikmatnoun14/beyond-the-alert-box-from-stored-xss-to-account-takeover-through-session-fixation-2d86cde94a54?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
