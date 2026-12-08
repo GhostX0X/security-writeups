@@ -1,3 +1,6 @@
+## 📅 08 December 2026
+
+- **[OAuth Account Takeover at Grammarly via Token Reuse](https://masimshahzad.medium.com/oauth-account-takeover-at-grammarly-via-token-reuse-179fab2a25a9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 07 December 2026
 
 - **[How I Pulled Off a Zero-Click Account Takeover on a $150M Website](https://medium.com/@dreadpacket/how-i-pulled-off-a-zero-click-account-takeover-on-a-150m-website-f36e890a216b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

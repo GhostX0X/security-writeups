@@ -1,3 +1,6 @@
+## 📅 08 December 2026
+
+- **[OAuth Account Takeover at Grammarly via Token Reuse](https://masimshahzad.medium.com/oauth-account-takeover-at-grammarly-via-token-reuse-179fab2a25a9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 07 December 2026
 
 - **[OAuth Account Hijacking: The Dirty Dancing Token Leak](https://masimshahzad.medium.com/oauth-account-hijacking-the-dirty-dancing-token-leak-ef718c358d9a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

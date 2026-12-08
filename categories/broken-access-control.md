@@ -1,3 +1,6 @@
+## 📅 08 December 2026
+
+- **[Broken Access Control di SIFEBI UIN Ponorogo: Akun Daftar Sendiri Bisa Membaca 6.479 Data Civitas](https://medium.com/@galangrevolusi35/broken-access-control-di-sifebi-uin-ponorogo-akun-daftar-sendiri-bisa-membaca-6-479-data-civitas-69ffe4a16fbc?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 06 December 2026
 
 - **[IDOR and Broken Access Control: A Complete Guide for Bug Bounty Hunters | By Samadhan Shimple](https://samadhanshimple.medium.com/idor-and-broken-access-control-a-complete-guide-for-bug-bounty-hunters-by-samadhan-shimple-8e4e7c16cb70?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
