@@ -1,3 +1,6 @@
+## 📅 08 December 2026
+
+- **[How Does SQL Injection Bypass Authentication?](https://medium.com/@madhan21901/how-does-sql-injection-bypass-authentication-042eb58a7ff0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 07 December 2026
 
 - **[SQL Injection in a Windows Application Exposing Millions of Records](https://medium.com/@dreadpacket/sql-injection-in-a-windows-application-exposing-millions-of-records-3814dda58b27?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

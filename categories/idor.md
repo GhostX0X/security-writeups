@@ -1,3 +1,6 @@
+## 📅 08 December 2026
+
+- **[Two Accounts, One Swapped ID: IDOR End To End](https://kd-200.medium.com/two-accounts-one-swapped-id-idor-end-to-end-46c0f09f7c19?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 07 December 2026
 
 - **[IDOR Vulnerability: User ID Controlled by Request Parameter — PortSwigger Lab Walkthrough](https://medium.com/@majid.404.pk/idor-vulnerability-user-id-controlled-by-request-parameter-portswigger-lab-walkthrough-bdbe0bb8d2a0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
