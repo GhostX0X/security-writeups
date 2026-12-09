@@ -1,3 +1,6 @@
+## 📅 08 December 2026
+
+- **[Sensitive Data Exposure via Base64 File Upload: A Source Code Walkthrough](https://sanaullahamankorai.medium.com/sensitive-data-exposure-via-base64-file-upload-a-source-code-walkthrough-edd87909d481?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 07 December 2026
 
 - **[What Should an E‑Commerce Pentest Cover?](https://medium.com/reflectiz/what-should-an-e-commerce-pentest-cover-d63582806c5c?source=rss------pentesting-5)** _(Medium Pentesting)_
