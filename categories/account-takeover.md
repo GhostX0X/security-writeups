@@ -1,3 +1,9 @@
+## 📅 09 December 2026
+
+- **[From a JS file to 800+ internal services, Spring Boot Actuators Access, etc. (SSRF)](https://basu-banakar.medium.com/from-a-js-file-to-800-internal-services-spring-boot-actuators-access-etc-ssrf-53f801d4cba9?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 09 December 2026
+
+- **[From a JS file to 800+ internal services, Spring Boot Actuators Access, etc. (SSRF)](https://basu-banakar.medium.com/from-a-js-file-to-800-internal-services-spring-boot-actuators-access-etc-ssrf-53f801d4cba9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 08 December 2026
 
 - **[OAuth Account Takeover at Grammarly via Token Reuse](https://masimshahzad.medium.com/oauth-account-takeover-at-grammarly-via-token-reuse-179fab2a25a9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

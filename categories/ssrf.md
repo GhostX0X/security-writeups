@@ -1,5 +1,11 @@
 ## 📅 09 December 2026
 
+- **[From a JS file to 800+ internal services, Spring Boot Actuators Access, etc. (SSRF)](https://basu-banakar.medium.com/from-a-js-file-to-800-internal-services-spring-boot-actuators-access-etc-ssrf-53f801d4cba9?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 09 December 2026
+
+- **[From a JS file to 800+ internal services, Spring Boot Actuators Access, etc. (SSRF)](https://basu-banakar.medium.com/from-a-js-file-to-800-internal-services-spring-boot-actuators-access-etc-ssrf-53f801d4cba9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 09 December 2026
+
 - **[One Backslash, Two Interpretations: Readable SSRF in an Apple Pay Integration](https://medium.com/@redhunter01/one-backslash-two-interpretations-readable-ssrf-in-an-apple-pay-integration-ed51a102b9d5?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 05 December 2026
 

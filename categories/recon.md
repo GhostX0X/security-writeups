@@ -1,3 +1,6 @@
+## 📅 09 December 2026
+
+- **[AIRecon: Your Own Self-Hosted AI Cybersecurity Agent!](https://medium.com/@pentesterclubpvtltd/airecon-your-own-self-hosted-ai-cybersecurity-agent-04a656fdf22d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 06 December 2026
 
 - **[Building SentinelRecon: An AI-Assisted Reconnaissance and OSINT Framework](https://medium.com/@doummas/building-sentinelrecon-an-ai-assisted-reconnaissance-and-osint-framework-e14631b85a6f?source=rss------pentesting-5)** _(Medium Pentesting)_
