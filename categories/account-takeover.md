@@ -1,3 +1,9 @@
+## 📅 10 December 2026
+
+- **[Account Takeover Through a Password Recovery Vulnerability in a Financial Mobile Application](https://medium.com/@firco40/account-takeover-through-a-password-recovery-vulnerability-in-a-financial-mobile-application-7d998426a264?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 10 December 2026
+
+- **[Breaking the 30-Second Barrier: How an OTP Vulnerability Could Lead to Account Takeover](https://medium.com/@firco40/breaking-the-30-second-barrier-how-an-otp-vulnerability-could-lead-to-account-takeover-293c1075183d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 09 December 2026
 
 - **[From a JS file to 800+ internal services, Spring Boot Actuators Access, etc. (SSRF)](https://basu-banakar.medium.com/from-a-js-file-to-800-internal-services-spring-boot-actuators-access-etc-ssrf-53f801d4cba9?source=rss------pentesting-5)** _(Medium Pentesting)_
