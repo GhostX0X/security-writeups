@@ -1,3 +1,6 @@
+## 📅 11 December 2026
+
+- **[Facebook CSRF: Full Account Takeover via Contact Import](https://masimshahzad.medium.com/facebook-csrf-full-account-takeover-via-contact-import-1dcff370c5bd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 10 December 2026
 
 - **[Account Takeover Through a Password Recovery Vulnerability in a Financial Mobile Application](https://medium.com/@firco40/account-takeover-through-a-password-recovery-vulnerability-in-a-financial-mobile-application-7d998426a264?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

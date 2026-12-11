@@ -1,3 +1,6 @@
+## 📅 11 December 2026
+
+- **[TryHackMe Advent of Cyber 2026 Day 9 Writeup: Next Door Neighbour (IDOR)](https://dorbiter.medium.com/tryhackme-advent-of-cyber-2026-day-9-writeup-next-door-neighbour-idor-ead79aacb4f3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 08 December 2026
 
 - **[Two Accounts, One Swapped ID: IDOR End To End](https://kd-200.medium.com/two-accounts-one-swapped-id-idor-end-to-end-46c0f09f7c19?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

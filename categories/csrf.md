@@ -1,3 +1,6 @@
+## 📅 11 December 2026
+
+- **[Facebook CSRF: Full Account Takeover via Contact Import](https://masimshahzad.medium.com/facebook-csrf-full-account-takeover-via-contact-import-1dcff370c5bd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 06 December 2026
 
 - **[Creating Admin API Tokens Through CSRF](https://1yz02.medium.com/creating-admin-api-tokens-through-csrf-1512ab2d530b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
