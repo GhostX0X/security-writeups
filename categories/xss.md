@@ -1,3 +1,6 @@
+## 📅 11 December 2026
+
+- **[Two P2 Stored XSS Bugs in the Same App — One Hiding in a Form, One Hiding in a Dependency](https://yahya-hcini.medium.com/two-p2-stored-xss-bugs-in-the-same-app-one-hiding-in-a-form-one-hiding-in-a-dependency-be7b62ebbeeb?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 08 December 2026
 
 - **[Understanding Reflected XSS in JavaScript Template Literals | PortSwigger Lab](https://medium.com/@daboss7er/understanding-reflected-xss-in-javascript-template-literals-portswigger-lab-1fedbc090c44?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

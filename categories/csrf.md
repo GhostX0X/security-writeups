@@ -1,5 +1,8 @@
 ## 📅 11 December 2026
 
+- **[How I Discovered a CSRF Vulnerability That Allows Account Deletion Without Email Verification](https://medium.com/@Abood_XHacker/how-i-discovered-a-csrf-vulnerability-that-allows-account-deletion-without-email-verification-ba6d539f9bca?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 11 December 2026
+
 - **[Facebook CSRF: Full Account Takeover via Contact Import](https://masimshahzad.medium.com/facebook-csrf-full-account-takeover-via-contact-import-1dcff370c5bd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 06 December 2026
 
