@@ -1,3 +1,6 @@
+## 📅 12 December 2026
+
+- **[From Self-XSS to Mass Account Takeover](https://medium.com/@harshawasthi919/from-self-xss-to-mass-account-takeover-2babbd97a82b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 11 December 2026
 
 - **[Two P2 Stored XSS Bugs in the Same App — One Hiding in a Form, One Hiding in a Dependency](https://yahya-hcini.medium.com/two-p2-stored-xss-bugs-in-the-same-app-one-hiding-in-a-form-one-hiding-in-a-dependency-be7b62ebbeeb?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

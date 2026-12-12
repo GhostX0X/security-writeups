@@ -1,3 +1,6 @@
+## 📅 12 December 2026
+
+- **[From Self-XSS to Mass Account Takeover](https://medium.com/@harshawasthi919/from-self-xss-to-mass-account-takeover-2babbd97a82b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 11 December 2026
 
 - **[Facebook CSRF: Full Account Takeover via Contact Import](https://masimshahzad.medium.com/facebook-csrf-full-account-takeover-via-contact-import-1dcff370c5bd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
