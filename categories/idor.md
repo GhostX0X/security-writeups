@@ -1,3 +1,12 @@
+## 📅 13 December 2026
+
+- **[Skeler Labs: Free Routers via IDOR Breaking Pixel Shop’s Checkout](https://medium.com/@usman786faridi/skeler-labs-free-routers-via-idor-breaking-pixel-shops-checkout-3798a9fb645d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 13 December 2026
+
+- **[How I Discovered an IDOR Vulnerability That Exposed Private User Support Conversations](https://medium.com/@0xfalcon7/how-i-discovered-an-idor-vulnerability-that-exposed-private-user-support-conversations-f45dc64ecf1c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 13 December 2026
+
+- **[One HTTP Request to Lock Out Every Tally Customer (IDOR)](https://infosecwriteups.com/tallyira-sec-002-one-http-request-to-lock-out-every-tally-customer-the-notify-state-change-idor-b0ea1ae48a29?source=rss------security-5)** _(Medium Security)_
 ## 📅 11 December 2026
 
 - **[TryHackMe Advent of Cyber 2026 Day 9 Writeup: Next Door Neighbour (IDOR)](https://dorbiter.medium.com/tryhackme-advent-of-cyber-2026-day-9-writeup-next-door-neighbour-idor-ead79aacb4f3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

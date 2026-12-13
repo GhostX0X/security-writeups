@@ -1,3 +1,6 @@
+## 📅 12 December 2026
+
+- **[PRO TIPS FOR JS ANALYSIS/RECON](https://megabyte0101.medium.com/pro-tips-for-js-analysis-recon-1cfe212d3e8b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 09 December 2026
 
 - **[AIRecon: Your Own Self-Hosted AI Cybersecurity Agent!](https://medium.com/@pentesterclubpvtltd/airecon-your-own-self-hosted-ai-cybersecurity-agent-04a656fdf22d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
