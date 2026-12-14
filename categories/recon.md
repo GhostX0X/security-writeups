@@ -1,3 +1,6 @@
+## 📅 13 December 2026
+
+- **[The Bug Bounty Workflow I Actually Use: Recon to Report](https://medium.com/@jackbug/the-bug-bounty-workflow-i-actually-use-recon-to-report-249d1d454fdf?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 12 December 2026
 
 - **[PRO TIPS FOR JS ANALYSIS/RECON](https://megabyte0101.medium.com/pro-tips-for-js-analysis-recon-1cfe212d3e8b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
