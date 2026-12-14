@@ -1,3 +1,6 @@
+## 📅 14 December 2026
+
+- **[How Stored XSS Really Works — and Why Output Encoding Beats Input Filtering](https://medium.com/@jackbug/how-stored-xss-really-works-and-why-output-encoding-beats-input-filtering-c04099bf5b35?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 12 December 2026
 
 - **[From Self-XSS to Mass Account Takeover](https://medium.com/@harshawasthi919/from-self-xss-to-mass-account-takeover-2babbd97a82b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

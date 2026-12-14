@@ -1,3 +1,9 @@
+## 📅 14 December 2026
+
+- **[The Anatomy of a JWT: Understanding how JSON Web Tokens (JWTs) really work](https://infosecwriteups.com/the-anatomy-of-a-jwt-understanding-how-json-web-tokens-jwts-really-work-4f26e59a610a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 14 December 2026
+
+- **[Mitigating Personal Security, Home Vulnerability, and Regulatory Risks from Real-Time Location…](https://medium.com/@parkerava340/mitigating-personal-security-home-vulnerability-and-regulatory-risks-from-real-time-location-114d1cf03e28?source=rss------security-5)** _(Medium Security)_
 ## 📅 12 December 2026
 
 - **[From Self-XSS to Mass Account Takeover](https://medium.com/@harshawasthi919/from-self-xss-to-mass-account-takeover-2babbd97a82b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
