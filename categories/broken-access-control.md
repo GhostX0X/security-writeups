@@ -1,3 +1,6 @@
+## 📅 15 December 2026
+
+- **[Exploiting Broken Access Control in Multi-Step Processes — PortSwigger Lab Walkthrough](https://medium.com/@abdobelal069/exploiting-broken-access-control-in-multi-step-processes-portswigger-lab-walkthrough-4481c45e4b19?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 08 December 2026
 
 - **[Broken Access Control di SIFEBI UIN Ponorogo: Akun Daftar Sendiri Bisa Membaca 6.479 Data Civitas](https://medium.com/@galangrevolusi35/broken-access-control-di-sifebi-uin-ponorogo-akun-daftar-sendiri-bisa-membaca-6-479-data-civitas-69ffe4a16fbc?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

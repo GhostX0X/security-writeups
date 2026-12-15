@@ -1,3 +1,6 @@
+## 📅 15 December 2026
+
+- **[OAuth vs API Key vs Basic Authentication in Oracle Integration Cloud: Which Should You Use?](https://medium.com/@saurabhagrawal95/oauth-vs-api-key-vs-basic-authentication-in-oracle-integration-cloud-which-should-you-use-a80bb711fdf1?source=rss------security-5)** _(Medium Security)_
 ## 📅 08 December 2026
 
 - **[OAuth Account Takeover at Grammarly via Token Reuse](https://masimshahzad.medium.com/oauth-account-takeover-at-grammarly-via-token-reuse-179fab2a25a9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

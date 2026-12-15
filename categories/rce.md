@@ -1,3 +1,6 @@
+## 📅 15 December 2026
+
+- **[8 Open-Source Tools That Map Your Attack Surface Before Attackers Do](https://medium.com/@msbj/8-open-source-tools-that-map-your-attack-surface-before-attackers-do-3d006e63bd5d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 08 December 2026
 
 - **[Sensitive Data Exposure via Base64 File Upload: A Source Code Walkthrough](https://sanaullahamankorai.medium.com/sensitive-data-exposure-via-base64-file-upload-a-source-code-walkthrough-edd87909d481?source=rss------pentesting-5)** _(Medium Pentesting)_

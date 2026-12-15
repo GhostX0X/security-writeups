@@ -1,3 +1,6 @@
+## 📅 15 December 2026
+
+- **[Change One Number, See Someone Else’s Data: How IDOR Works](https://medium.com/@Msumyansafdar/change-one-number-see-someone-elses-data-how-idor-works-b4a024fd19ee?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 13 December 2026
 
 - **[Skeler Labs: Free Routers via IDOR Breaking Pixel Shop’s Checkout](https://medium.com/@usman786faridi/skeler-labs-free-routers-via-idor-breaking-pixel-shops-checkout-3798a9fb645d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
