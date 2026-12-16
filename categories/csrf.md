@@ -1,3 +1,6 @@
+## 📅 16 December 2026
+
+- **[I Solved All 11 PortSwigger CSRF Labs Using Caido (No Burp Suite)](https://medium.com/@muhammad-ayan-cyber/i-solved-all-11-portswigger-csrf-labs-using-caido-no-burp-suite-7cb689ff31bc?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 11 December 2026
 
 - **[How I Discovered a CSRF Vulnerability That Allows Account Deletion Without Email Verification](https://medium.com/@Abood_XHacker/how-i-discovered-a-csrf-vulnerability-that-allows-account-deletion-without-email-verification-ba6d539f9bca?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

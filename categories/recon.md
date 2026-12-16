@@ -1,3 +1,6 @@
+## 📅 15 December 2026
+
+- **[Katana: A Powerful Web Crawling and Reconnaissance Tool [Cheat Sheet]](https://medium.com/@vitatoeclementine231/katana-a-powerful-web-crawling-and-reconnaissance-tool-cheat-sheet-64f7e8db8a1f?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 13 December 2026
 
 - **[The Bug Bounty Workflow I Actually Use: Recon to Report](https://medium.com/@jackbug/the-bug-bounty-workflow-i-actually-use-recon-to-report-249d1d454fdf?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

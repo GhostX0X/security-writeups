@@ -1,3 +1,6 @@
+## 📅 16 December 2026
+
+- **[YouTube IDOR: Private Videos Leaked Through Google Ads](https://masimshahzad.medium.com/youtube-idor-private-videos-leaked-through-google-ads-02bba78d65cd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 15 December 2026
 
 - **[Change One Number, See Someone Else’s Data: How IDOR Works](https://medium.com/@Msumyansafdar/change-one-number-see-someone-elses-data-how-idor-works-b4a024fd19ee?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

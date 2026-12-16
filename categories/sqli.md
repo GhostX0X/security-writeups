@@ -1,3 +1,6 @@
+## 📅 15 December 2026
+
+- **[From SQL Injection to Java RCE: When a Database Flaw Becomes a Server Compromise.](https://medium.com/@mateodeoliveira/from-another-sql-injection-to-a-rce-java-execution-6e7717f71981?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 08 December 2026
 
 - **[How Does SQL Injection Bypass Authentication?](https://medium.com/@madhan21901/how-does-sql-injection-bypass-authentication-042eb58a7ff0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

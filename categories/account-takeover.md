@@ -1,3 +1,9 @@
+## 📅 16 December 2026
+
+- **[De AP corporativo olvidado a laboratorio de pentesting WiFi… (Reviviendo un Cisco Aironet 2602i)](https://hackedbyhaz3l.medium.com/de-ap-corporativo-olvidado-a-laboratorio-de-pentesting-wifi-reviviendo-un-cisco-aironet-2602i-723db17bc8be?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 16 December 2026
+
+- **[GitHub Account Takeover: The Dotless ı Password Reset](https://masimshahzad.medium.com/github-account-takeover-the-dotless-%C4%B1-password-reset-b7f7915921e0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 14 December 2026
 
 - **[The Anatomy of a JWT: Understanding how JSON Web Tokens (JWTs) really work](https://infosecwriteups.com/the-anatomy-of-a-jwt-understanding-how-json-web-tokens-jwts-really-work-4f26e59a610a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

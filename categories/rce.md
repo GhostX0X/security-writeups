@@ -1,5 +1,11 @@
 ## 📅 15 December 2026
 
+- **[From SQL Injection to Java RCE: When a Database Flaw Becomes a Server Compromise.](https://medium.com/@mateodeoliveira/from-another-sql-injection-to-a-rce-java-execution-6e7717f71981?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 16 December 2026
+
+- **[Google App Engine RCE: $36,337 via Hidden Internal APIs](https://masimshahzad.medium.com/google-app-engine-rce-36-337-via-hidden-internal-apis-6e99581c568f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 15 December 2026
+
 - **[8 Open-Source Tools That Map Your Attack Surface Before Attackers Do](https://medium.com/@msbj/8-open-source-tools-that-map-your-attack-surface-before-attackers-do-3d006e63bd5d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 08 December 2026
 
