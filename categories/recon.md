@@ -1,3 +1,9 @@
+## 📅 16 December 2026
+
+- **[VanguardHTTP v1.1.0.0: Rethinking Web Fingerprinting Across 10 Recon Channels](https://medium.com/@denizhalil/vanguardhttp-v1-1-0-0-rethinking-web-fingerprinting-across-10-recon-channels-20574ba8061b?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 16 December 2026
+
+- **[VanguardHTTP v1.1.0.0: Rethinking Web Fingerprinting Across 10 Recon Channels](https://medium.com/@denizhalil/vanguardhttp-v1-1-0-0-rethinking-web-fingerprinting-across-10-recon-channels-20574ba8061b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 15 December 2026
 
 - **[Katana: A Powerful Web Crawling and Reconnaissance Tool [Cheat Sheet]](https://medium.com/@vitatoeclementine231/katana-a-powerful-web-crawling-and-reconnaissance-tool-cheat-sheet-64f7e8db8a1f?source=rss------pentesting-5)** _(Medium Pentesting)_

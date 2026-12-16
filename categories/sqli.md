@@ -1,3 +1,6 @@
+## 📅 16 December 2026
+
+- **[How I Found a Critical SQL Injection in Software Used by 100+ Indian Governments…](https://medium.com/@chauhansarthak3212/how-i-found-a-critical-sql-injection-in-software-used-by-100-indian-governments-48fcd2e9f166?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 15 December 2026
 
 - **[From SQL Injection to Java RCE: When a Database Flaw Becomes a Server Compromise.](https://medium.com/@mateodeoliveira/from-another-sql-injection-to-a-rce-java-execution-6e7717f71981?source=rss------pentesting-5)** _(Medium Pentesting)_

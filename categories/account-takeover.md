@@ -1,5 +1,8 @@
 ## 📅 16 December 2026
 
+- **[Your Authenticator Code Isn’t Random. That’s Why It Works.](https://dzentota.medium.com/your-authenticator-code-isnt-random-that-s-why-it-works-b6817ce742ce?source=rss------security-5)** _(Medium Security)_
+## 📅 16 December 2026
+
 - **[De AP corporativo olvidado a laboratorio de pentesting WiFi… (Reviviendo un Cisco Aironet 2602i)](https://hackedbyhaz3l.medium.com/de-ap-corporativo-olvidado-a-laboratorio-de-pentesting-wifi-reviviendo-un-cisco-aironet-2602i-723db17bc8be?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 16 December 2026
 
