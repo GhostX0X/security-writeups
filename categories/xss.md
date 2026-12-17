@@ -1,5 +1,8 @@
 ## 📅 17 December 2026
 
+- **[Top 15 XSS Hunting Tools Every Bug Bounty Hunter Should Know | By Samadhan Shimple](https://meetcyber.net/top-15-xss-hunting-tools-every-bug-bounty-hunter-should-know-by-samadhan-shimple-fad07dd80f05?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 17 December 2026
+
 - **[How a Stored XSS in an Admin Panel Earned Me US$100](https://medium.com/@madhavanrayzz/how-a-stored-xss-in-an-admin-panel-earned-me-us-100-88621771ec5e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 16 December 2026
 
