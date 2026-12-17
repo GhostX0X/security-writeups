@@ -1,3 +1,6 @@
+## 📅 17 December 2026
+
+- **[How a Stored XSS in an Admin Panel Earned Me US$100](https://medium.com/@madhavanrayzz/how-a-stored-xss-in-an-admin-panel-earned-me-us-100-88621771ec5e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 16 December 2026
 
 - **[How I Stole Bob’s Cookies: A Stored XSS Walkthrough](https://sanaullahamankorai.medium.com/how-i-stole-bobs-cookies-a-stored-xss-walkthrough-1b7a457cc611?source=rss------pentesting-5)** _(Medium Pentesting)_
