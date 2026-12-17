@@ -1,3 +1,6 @@
+## 📅 17 December 2026
+
+- **[RAG Access Control: Check Permissions Before Building the Prompt](https://thupilipraveenkumar.medium.com/rag-access-control-check-permissions-before-building-the-prompt-117faefce0be?source=rss------security-5)** _(Medium Security)_
 ## 📅 15 December 2026
 
 - **[Exploiting Broken Access Control in Multi-Step Processes — PortSwigger Lab Walkthrough](https://medium.com/@abdobelal069/exploiting-broken-access-control-in-multi-step-processes-portswigger-lab-walkthrough-4481c45e4b19?source=rss------pentesting-5)** _(Medium Pentesting)_

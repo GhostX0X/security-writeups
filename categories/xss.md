@@ -1,3 +1,6 @@
+## 📅 16 December 2026
+
+- **[How I Stole Bob’s Cookies: A Stored XSS Walkthrough](https://sanaullahamankorai.medium.com/how-i-stole-bobs-cookies-a-stored-xss-walkthrough-1b7a457cc611?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 14 December 2026
 
 - **[How Stored XSS Really Works — and Why Output Encoding Beats Input Filtering](https://medium.com/@jackbug/how-stored-xss-really-works-and-why-output-encoding-beats-input-filtering-c04099bf5b35?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
