@@ -1,7 +1,7 @@
 # 📊 Status
 
-Last updated: 2026-12-18 03:10:00.835542 UTC
+Last updated: 2026-12-18 11:45:15.829984 UTC
 
-- xss: 3
-- sqli: 1
-- recon: 1
+- xss: 1
+- rce: 1
+- ssrf: 1

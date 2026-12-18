@@ -1,3 +1,6 @@
+## 📅 18 December 2026
+
+- **[Mozilla AWS RCE: WebPageTest Header Spoof & Zip Race](https://masimshahzad.medium.com/mozilla-aws-rce-webpagetest-header-spoof-zip-race-8c65004c3b7b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 15 December 2026
 
 - **[From SQL Injection to Java RCE: When a Database Flaw Becomes a Server Compromise.](https://medium.com/@mateodeoliveira/from-another-sql-injection-to-a-rce-java-execution-6e7717f71981?source=rss------pentesting-5)** _(Medium Pentesting)_
