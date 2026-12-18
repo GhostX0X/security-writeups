@@ -1,5 +1,8 @@
 ## 📅 18 December 2026
 
+- **[Quantum research lowers RSA factoring resource needs](https://medium.com/majordigest/quantum-research-lowers-rsa-factoring-resource-needs-6b3a6b6b61b7?source=rss------security-5)** _(Medium Security)_
+## 📅 18 December 2026
+
 - **[Mozilla AWS RCE: WebPageTest Header Spoof & Zip Race](https://masimshahzad.medium.com/mozilla-aws-rce-webpagetest-header-spoof-zip-race-8c65004c3b7b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 15 December 2026
 

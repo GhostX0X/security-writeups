@@ -1,3 +1,6 @@
+## 📅 18 December 2026
+
+- **[IDOR Explained: The Access-Control Bug Behind Countless Breaches](https://medium.com/@jackbug/idor-explained-the-access-control-bug-behind-countless-breaches-dbb87400f141?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 16 December 2026
 
 - **[YouTube IDOR: Private Videos Leaked Through Google Ads](https://masimshahzad.medium.com/youtube-idor-private-videos-leaked-through-google-ads-02bba78d65cd?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
