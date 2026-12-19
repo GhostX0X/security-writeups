@@ -1,3 +1,6 @@
+## 📅 19 December 2026
+
+- **[Finding Hidden Assets: Advanced Reconnaissance Techniques](https://medium.com/@reblinecybersec/finding-hidden-assets-advanced-reconnaissance-techniques-3f813b6b7d9d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 16 December 2026
 
 - **[VanguardHTTP v1.1.0.0: Rethinking Web Fingerprinting Across 10 Recon Channels](https://medium.com/@denizhalil/vanguardhttp-v1-1-0-0-rethinking-web-fingerprinting-across-10-recon-channels-20574ba8061b?source=rss------pentesting-5)** _(Medium Pentesting)_
