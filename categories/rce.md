@@ -1,5 +1,8 @@
 ## 📅 19 December 2026
 
+- **[Why a Security Leader Studied Human Resources](https://hataf-jahangiri.medium.com/why-a-security-leader-studied-human-resources-8ddd58171099?source=rss------security-5)** _(Medium Security)_
+## 📅 19 December 2026
+
 - **[Intercepting Screen Capture Behavior Requires Balancing Protection With Legitimate Workflows in…](https://medium.com/@md8265829/intercepting-screen-capture-behavior-requires-balancing-protection-with-legitimate-workflows-in-ead5333df182?source=rss------security-5)** _(Medium Security)_
 ## 📅 19 December 2026
 

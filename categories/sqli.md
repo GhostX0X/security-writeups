@@ -1,3 +1,6 @@
+## 📅 19 December 2026
+
+- **[Prompt Injection Is the SQL Injection of AI Agents](https://mujtaba-raza.medium.com/prompt-injection-is-the-sql-injection-of-ai-agents-4ae0f32cd66c?source=rss------security-5)** _(Medium Security)_
 ## 📅 17 December 2026
 
 - **[Eight Requests: Finding a Blind SQL Injection in NASA's GLOBE Staging Server](https://arjunjaincs.medium.com/eight-requests-finding-a-blind-sql-injection-in-nasas-globe-staging-server-2b4117355f3c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

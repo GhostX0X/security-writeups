@@ -1,3 +1,6 @@
+## 📅 19 December 2026
+
+- **[Domino — From IDOR to Root: A TryHackMe Walkthrough](https://medium.com/@Nouran.Rabie19/domino-from-idor-to-root-a-tryhackme-walkthrough-25239c306fcf?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 18 December 2026
 
 - **[IDOR Explained: The Access-Control Bug Behind Countless Breaches](https://medium.com/@jackbug/idor-explained-the-access-control-bug-behind-countless-breaches-dbb87400f141?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
