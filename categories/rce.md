@@ -1,3 +1,9 @@
+## 📅 19 December 2026
+
+- **[Intercepting Screen Capture Behavior Requires Balancing Protection With Legitimate Workflows in…](https://medium.com/@md8265829/intercepting-screen-capture-behavior-requires-balancing-protection-with-legitimate-workflows-in-ead5333df182?source=rss------security-5)** _(Medium Security)_
+## 📅 19 December 2026
+
+- **[We scanned 8 open-source AI apps for the AI vendors they can send data to](https://medium.com/@diasso/we-scanned-8-open-source-ai-apps-for-the-ai-vendors-they-can-send-data-to-1a7c3d474000?source=rss------security-5)** _(Medium Security)_
 ## 📅 18 December 2026
 
 - **[Quantum research lowers RSA factoring resource needs](https://medium.com/majordigest/quantum-research-lowers-rsa-factoring-resource-needs-6b3a6b6b61b7?source=rss------security-5)** _(Medium Security)_
