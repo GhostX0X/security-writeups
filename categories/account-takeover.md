@@ -1,3 +1,6 @@
+## 📅 20 December 2026
+
+- **[Chaining Broken Function-Level Authorization and Stored XSS to Achieve Admin Account Takeover](https://medium.com/@ahmed.mahmoud.infosec/chaining-broken-function-level-authorization-and-stored-xss-to-achieve-admin-account-takeover-4572f30556d2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 16 December 2026
 
 - **[Your Authenticator Code Isn’t Random. That’s Why It Works.](https://dzentota.medium.com/your-authenticator-code-isnt-random-that-s-why-it-works-b6817ce742ce?source=rss------security-5)** _(Medium Security)_

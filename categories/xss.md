@@ -1,3 +1,6 @@
+## 📅 20 December 2026
+
+- **[Chaining Broken Function-Level Authorization and Stored XSS to Achieve Admin Account Takeover](https://medium.com/@ahmed.mahmoud.infosec/chaining-broken-function-level-authorization-and-stored-xss-to-achieve-admin-account-takeover-4572f30556d2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 17 December 2026
 
 - **[Top 15 XSS Hunting Tools Every Bug Bounty Hunter Should Know | By Samadhan Shimple](https://meetcyber.net/top-15-xss-hunting-tools-every-bug-bounty-hunter-should-know-by-samadhan-shimple-fad07dd80f05?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
