@@ -1,3 +1,6 @@
+## 📅 20 December 2026
+
+- **[Recon Automation: Building Your Own Security Research Workflow](https://medium.com/@reblinecybersec/recon-automation-building-your-own-security-research-workflow-2dc4855f9209?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 19 December 2026
 
 - **[Finding Hidden Assets: Advanced Reconnaissance Techniques](https://medium.com/@reblinecybersec/finding-hidden-assets-advanced-reconnaissance-techniques-3f813b6b7d9d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
