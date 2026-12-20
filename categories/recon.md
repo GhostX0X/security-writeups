@@ -1,5 +1,8 @@
 ## 📅 20 December 2026
 
+- **[Ethical Hacking-এ Reconnaissance: আক্রমণের আগে হ্যাকাররা কীভাবে তথ্য সংগ্রহ করে?](https://medium.com/@zakirdev90/ethical-hacking-%E0%A6%8F-reconnaissance-%E0%A6%86%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%97%E0%A7%87-%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%B0%E0%A6%BE-%E0%A6%95%E0%A7%80%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%B8%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%B9-%E0%A6%95%E0%A6%B0%E0%A7%87-4441aeb194f0?source=rss------security-5)** _(Medium Security)_
+## 📅 20 December 2026
+
 - **[Recon Automation: Building Your Own Security Research Workflow](https://medium.com/@reblinecybersec/recon-automation-building-your-own-security-research-workflow-2dc4855f9209?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 19 December 2026
 
