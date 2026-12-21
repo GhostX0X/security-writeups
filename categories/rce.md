@@ -1,3 +1,6 @@
+## 📅 21 December 2026
+
+- **[Capping what an AI agent’s wallet can spend and call, enforced on chain](https://medium.com/@thirumurugan82003/capping-what-an-ai-agents-wallet-can-spend-and-call-enforced-on-chain-11f37ec9733e?source=rss------security-5)** _(Medium Security)_
 ## 📅 19 December 2026
 
 - **[Why a Security Leader Studied Human Resources](https://hataf-jahangiri.medium.com/why-a-security-leader-studied-human-resources-8ddd58171099?source=rss------security-5)** _(Medium Security)_
