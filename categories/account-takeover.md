@@ -1,3 +1,6 @@
+## 📅 21 December 2026
+
+- **[From test/test to Account Takeover: Chaining Three Bugs in a Telecom Login Server](https://medium.com/@silentcipher420/from-test-test-to-account-takeover-chaining-three-bugs-in-a-telecom-login-server-ba4757df6851?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 20 December 2026
 
 - **[Chaining Broken Function-Level Authorization and Stored XSS to Achieve Admin Account Takeover](https://medium.com/@ahmed.mahmoud.infosec/chaining-broken-function-level-authorization-and-stored-xss-to-achieve-admin-account-takeover-4572f30556d2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

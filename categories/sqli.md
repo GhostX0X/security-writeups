@@ -1,3 +1,6 @@
+## 📅 21 December 2026
+
+- **[SQL Injection Explained ️](https://medium.com/the-60-second-programmer/sql-injection-explained-%EF%B8%8F-8339ade9b476?source=rss------security-5)** _(Medium Security)_
 ## 📅 19 December 2026
 
 - **[Prompt Injection Is the SQL Injection of AI Agents](https://mujtaba-raza.medium.com/prompt-injection-is-the-sql-injection-of-ai-agents-4ae0f32cd66c?source=rss------security-5)** _(Medium Security)_
