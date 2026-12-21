@@ -1,5 +1,8 @@
 ## 📅 21 December 2026
 
+- **[Two Critical PHP RCE Flaws: Why Apache mod_php Needs Attention](https://medium.com/@naveedkumbhar/two-critical-php-rce-flaws-why-apache-mod-php-needs-attention-bff442d66e3f?source=rss------security-5)** _(Medium Security)_
+## 📅 21 December 2026
+
 - **[Capping what an AI agent’s wallet can spend and call, enforced on chain](https://medium.com/@thirumurugan82003/capping-what-an-ai-agents-wallet-can-spend-and-call-enforced-on-chain-11f37ec9733e?source=rss------security-5)** _(Medium Security)_
 ## 📅 19 December 2026
 
