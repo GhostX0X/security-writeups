@@ -1,3 +1,6 @@
+## 📅 22 December 2026
+
+- **[Authentication vs Authorization Bugs: The Flaws That Lead to Account Takeover](https://nitingavhane.medium.com/authentication-vs-authorization-bugs-the-flaws-that-lead-to-account-takeover-ed36983c450c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 21 December 2026
 
 - **[From test/test to Account Takeover: Chaining Three Bugs in a Telecom Login Server](https://medium.com/@silentcipher420/from-test-test-to-account-takeover-chaining-three-bugs-in-a-telecom-login-server-ba4757df6851?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

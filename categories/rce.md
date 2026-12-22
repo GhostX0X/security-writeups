@@ -1,3 +1,6 @@
+## 📅 22 December 2026
+
+- **[HubSpot RCE: HubL Expression Language Injection](https://masimshahzad.medium.com/hubspot-rce-hubl-expression-language-injection-1b85ce928421?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 21 December 2026
 
 - **[Two Critical PHP RCE Flaws: Why Apache mod_php Needs Attention](https://medium.com/@naveedkumbhar/two-critical-php-rce-flaws-why-apache-mod-php-needs-attention-bff442d66e3f?source=rss------security-5)** _(Medium Security)_
