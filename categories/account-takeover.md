@@ -1,5 +1,8 @@
 ## 📅 22 December 2026
 
+- **[Uber Account Takeover: $10K Reset Token Leak](https://masimshahzad.medium.com/uber-account-takeover-10k-reset-token-leak-7f071b6e1162?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 22 December 2026
+
 - **[Authentication vs Authorization Bugs: The Flaws That Lead to Account Takeover](https://nitingavhane.medium.com/authentication-vs-authorization-bugs-the-flaws-that-lead-to-account-takeover-ed36983c450c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 21 December 2026
 
