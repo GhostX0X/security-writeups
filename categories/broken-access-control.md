@@ -1,3 +1,6 @@
+## 📅 22 December 2026
+
+- **[Things I Always Check for Broken Access Control in a Web App](https://medium.com/@vedanthore/things-i-always-check-for-broken-access-control-in-a-web-app-c467383677a6?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 17 December 2026
 
 - **[RAG Access Control: Check Permissions Before Building the Prompt](https://thupilipraveenkumar.medium.com/rag-access-control-check-permissions-before-building-the-prompt-117faefce0be?source=rss------security-5)** _(Medium Security)_

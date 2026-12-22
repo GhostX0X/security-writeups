@@ -1,3 +1,6 @@
+## 📅 22 December 2026
+
+- **[XSS golfing with AI](https://portswigger.net/research/xss-golfing-with-ai)** _(PortSwigger Research)_
 ## 📅 20 December 2026
 
 - **[Chaining Broken Function-Level Authorization and Stored XSS to Achieve Admin Account Takeover](https://medium.com/@ahmed.mahmoud.infosec/chaining-broken-function-level-authorization-and-stored-xss-to-achieve-admin-account-takeover-4572f30556d2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

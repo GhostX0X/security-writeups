@@ -1,3 +1,6 @@
+## 📅 22 December 2026
+
+- **[Chaining IDOR, Verb Tampering and XXE in HTB Web Attacks Skill Assessment](https://medium.com/@anaselgyar767/chaining-idor-verb-tampering-and-xxe-web-attacks-skill-assessment-25d0a568f93d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 19 December 2026
 
 - **[Domino — From IDOR to Root: A TryHackMe Walkthrough](https://medium.com/@Nouran.Rabie19/domino-from-idor-to-root-a-tryhackme-walkthrough-25239c306fcf?source=rss------pentesting-5)** _(Medium Pentesting)_
