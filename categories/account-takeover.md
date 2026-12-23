@@ -1,5 +1,8 @@
 ## 📅 23 December 2026
 
+- **[From Password Reset to Account Takeover: The Ultimate Bug Bounty Checklist](https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 23 December 2026
+
 - **[Information Disclosure & Broken Authentication Leading to Account Takeover on Kemenhub Subdomain](https://medium.com/@Bayz0zora_/information-disclosure-broken-authentication-leading-to-account-takeover-on-kemenhub-subdomain-3c94d85948da?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 22 December 2026
 

@@ -1,3 +1,9 @@
+## 📅 23 December 2026
+
+- **[Bypassing the AWS WAF — Popover API XSS ,](https://medium.com/@cybersecplayground/bypassing-the-aws-waf-popover-api-xss-2c88e8e7a160?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 23 December 2026
+
+- **[When dangerouslySetInnerHTML Lives Up to Its Name: Hunting a Stored XSS in a React Delete Modal](https://medium.com/@nourammar877/when-dangerouslysetinnerhtml-lives-up-to-its-name-hunting-a-stored-xss-in-a-react-delete-modal-eb6915af1839?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 22 December 2026
 
 - **[XSS golfing with AI](https://portswigger.net/research/xss-golfing-with-ai)** _(PortSwigger Research)_

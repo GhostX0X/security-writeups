@@ -1,8 +1,7 @@
 # 📊 Status
 
-Last updated: 2026-12-23 03:59:11.398364 UTC
+Last updated: 2026-12-23 12:52:02.237745 UTC
 
-- xss: 2
-- ssrf: 1
+- xss: 4
 - account-takeover: 1
-- idor: 1
+- sqli: 1

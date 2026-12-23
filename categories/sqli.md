@@ -1,3 +1,6 @@
+## 📅 23 December 2026
+
+- **[Yahoo Root SQL Injection: Double URL Decoding Flaw](https://masimshahzad.medium.com/yahoo-root-sql-injection-double-url-decoding-flaw-726fc581cdb2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 21 December 2026
 
 - **[SQL Injection Explained ️](https://medium.com/the-60-second-programmer/sql-injection-explained-%EF%B8%8F-8339ade9b476?source=rss------security-5)** _(Medium Security)_
