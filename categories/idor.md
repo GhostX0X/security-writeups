@@ -1,3 +1,12 @@
+## 📅 23 December 2026
+
+- **[How a Simple IDOR Earned Me My First Bug Bounty (€920)](https://medium.com/@ercenmelih/how-a-simple-idor-earned-me-my-first-bug-bounty-920-4581fe8053a3?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 23 December 2026
+
+- **[How a Simple IDOR Earned Me My First Bug Bounty (€920)](https://medium.com/@ercenmelih/how-a-simple-idor-earned-me-my-first-bug-bounty-920-4581fe8053a3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 23 December 2026
+
+- **[Finding an IDOR in a WordPress MCP endpoint](https://trgomez.medium.com/finding-an-idor-in-a-wordpress-mcp-endpoint-6c6960938f64?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 22 December 2026
 
 - **[Chaining IDOR, Verb Tampering and XXE in HTB Web Attacks Skill Assessment](https://medium.com/@anaselgyar767/chaining-idor-verb-tampering-and-xxe-web-attacks-skill-assessment-25d0a568f93d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

@@ -1,5 +1,14 @@
 ## 📅 23 December 2026
 
+- **[From a Simple Login Page Bypass to Full Account Takeover: How Two Bugs Led to One Critical Finding](https://medium.com/@Mohamed-Elsayed/from-a-simple-login-page-bypass-to-full-account-takeover-how-two-bugs-led-to-one-critical-finding-a9ca8838e63d?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 23 December 2026
+
+- **[From a Simple Login Page Bypass to Full Account Takeover: How Two Bugs Led to One Critical Finding](https://medium.com/@Mohamed-Elsayed/from-a-simple-login-page-bypass-to-full-account-takeover-how-two-bugs-led-to-one-critical-finding-a9ca8838e63d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 23 December 2026
+
+- **[Sahte “sahibinden” Sitesiyle 5.800 TL: Bir Oltalama Saldırısının Anatomisi](https://medium.com/@yusufalpertr/sahte-sahibinden-sitesiyle-5-800-tl-bir-oltalama-sald%C4%B1r%C4%B1s%C4%B1n%C4%B1n-anatomisi-9284b617295c?source=rss------security-5)** _(Medium Security)_
+## 📅 23 December 2026
+
 - **[From Password Reset to Account Takeover: The Ultimate Bug Bounty Checklist](https://infosecwriteups.com/from-password-reset-to-account-takeover-the-ultimate-bug-bounty-checklist-002ecefded54?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 

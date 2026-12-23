@@ -1,3 +1,6 @@
+## 📅 23 December 2026
+
+- **[Plain PKCE Is Not PKCE: How a Downgrade Breaks OAuth for Public Clients](https://medium.com/@omar.riadd/plain-pkce-is-not-pkce-how-a-downgrade-breaks-oauth-for-public-clients-51f44ea0d299?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 15 December 2026
 
 - **[OAuth vs API Key vs Basic Authentication in Oracle Integration Cloud: Which Should You Use?](https://medium.com/@saurabhagrawal95/oauth-vs-api-key-vs-basic-authentication-in-oracle-integration-cloud-which-should-you-use-a80bb711fdf1?source=rss------security-5)** _(Medium Security)_

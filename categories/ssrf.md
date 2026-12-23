@@ -1,5 +1,8 @@
 ## 📅 23 December 2026
 
+- **[How SSRF Works — and Why Your Server Should Never Trust a URL](https://medium.com/@jackbug/how-ssrf-works-and-why-your-server-should-never-trust-a-url-497d46a97947?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 23 December 2026
+
 - **[SSRF Explained: From a Simple URL Parameter to Cloud Metadata Exposure](https://nitingavhane.medium.com/ssrf-explained-from-a-simple-url-parameter-to-cloud-metadata-exposure-d9f56a37771e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 18 December 2026
 
