@@ -1,3 +1,6 @@
+## 📅 23 December 2026
+
+- **[Information Disclosure & Broken Authentication Leading to Account Takeover on Kemenhub Subdomain](https://medium.com/@Bayz0zora_/information-disclosure-broken-authentication-leading-to-account-takeover-on-kemenhub-subdomain-3c94d85948da?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 22 December 2026
 
 - **[Uber Account Takeover: $10K Reset Token Leak](https://masimshahzad.medium.com/uber-account-takeover-10k-reset-token-leak-7f071b6e1162?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

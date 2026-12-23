@@ -1,3 +1,6 @@
+## 📅 23 December 2026
+
+- **[SSRF Explained: From a Simple URL Parameter to Cloud Metadata Exposure](https://nitingavhane.medium.com/ssrf-explained-from-a-simple-url-parameter-to-cloud-metadata-exposure-d9f56a37771e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 18 December 2026
 
 - **[Airbnb SSRF: Chaining a LivePerson Open Redirect](https://masimshahzad.medium.com/airbnb-ssrf-chaining-a-liveperson-open-redirect-e2136c7bdcfe?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
