@@ -1,3 +1,6 @@
+## 📅 24 December 2026
+
+- **[Dropbox SSRF: $27K URL Parser Confusion Flaw](https://masimshahzad.medium.com/dropbox-ssrf-27k-url-parser-confusion-flaw-02fa84ac68e4?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 
 - **[How SSRF Works — and Why Your Server Should Never Trust a URL](https://medium.com/@jackbug/how-ssrf-works-and-why-your-server-should-never-trust-a-url-497d46a97947?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
