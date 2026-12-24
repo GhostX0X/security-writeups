@@ -1,3 +1,6 @@
+## 📅 24 December 2026
+
+- **[XSS in 2027: Reflected, Stored and DOM-Based Attacks With a Testing Methodology](https://nitingavhane.medium.com/xss-in-2027-reflected-stored-and-dom-based-attacks-with-a-testing-methodology-643c956c9d19?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 
 - **[Bypassing the AWS WAF — Popover API XSS ,](https://medium.com/@cybersecplayground/bypassing-the-aws-waf-popover-api-xss-2c88e8e7a160?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

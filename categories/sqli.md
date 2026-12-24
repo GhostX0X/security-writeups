@@ -1,5 +1,8 @@
 ## 📅 23 December 2026
 
+- **[Dead on Arrival: my first SQL injection was hiding in the subdomains everyone filters out](https://z-cypher1337.medium.com/dead-on-arrival-my-first-sql-injection-was-hiding-in-the-subdomains-everyone-filters-out-8a3f63c08580?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 23 December 2026
+
 - **[Yahoo Root SQL Injection: Double URL Decoding Flaw](https://masimshahzad.medium.com/yahoo-root-sql-injection-double-url-decoding-flaw-726fc581cdb2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 21 December 2026
 

@@ -1,3 +1,6 @@
+## 📅 24 December 2026
+
+- **[NemesIIS (CVE-2026–142748): How the Critical IIS/ASP.NET RCE Works, and How to Shut It Down](https://medium.com/@vigneshkumaroffsec/nemesiis-cve-2026-142748-how-the-critical-iis-asp-net-rce-works-and-how-to-shut-it-down-6baae9492895?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 22 December 2026
 
 - **[HubSpot RCE: HubL Expression Language Injection](https://masimshahzad.medium.com/hubspot-rce-hubl-expression-language-injection-1b85ce928421?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
