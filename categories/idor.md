@@ -1,3 +1,6 @@
+## 📅 24 December 2026
+
+- **[Day 1 : Understanding and Testing BOLA (IDOR)](https://medium.com/@pastinsecondssss/day-1-understanding-and-testing-bola-idor-3947025fb79d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 
 - **[How a Simple IDOR Earned Me My First Bug Bounty (€920)](https://medium.com/@ercenmelih/how-a-simple-idor-earned-me-my-first-bug-bounty-920-4581fe8053a3?source=rss------pentesting-5)** _(Medium Pentesting)_
