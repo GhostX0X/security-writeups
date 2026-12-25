@@ -1,3 +1,6 @@
+## 📅 25 December 2026
+
+- **[HackerOne Account Takeover via SCIM Provisioning](https://masimshahzad.medium.com/hackerone-account-takeover-via-scim-provisioning-8639ca78d73f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 
 - **[From a Password Change Verification Bypass to Full Account Takeover: How Two Bugs Led to One…](https://medium.com/@Mohamed-Elsayed/from-a-simple-login-page-bypass-to-full-account-takeover-how-two-bugs-led-to-one-critical-finding-a9ca8838e63d?source=rss------pentesting-5)** _(Medium Pentesting)_

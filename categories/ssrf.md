@@ -1,3 +1,6 @@
+## 📅 25 December 2026
+
+- **[Google Cloud SSRF: Stealing OAuth Tokens via GET](https://masimshahzad.medium.com/google-cloud-ssrf-stealing-oauth-tokens-via-get-37f55048d780?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 24 December 2026
 
 - **[Dropbox SSRF: $27K URL Parser Confusion Flaw](https://masimshahzad.medium.com/dropbox-ssrf-27k-url-parser-confusion-flaw-02fa84ac68e4?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

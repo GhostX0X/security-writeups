@@ -1,3 +1,6 @@
+## 📅 25 December 2026
+
+- **[Google Cloud SSRF: Stealing OAuth Tokens via GET](https://masimshahzad.medium.com/google-cloud-ssrf-stealing-oauth-tokens-via-get-37f55048d780?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 
 - **[Plain PKCE Is Not PKCE: How a Downgrade Breaks OAuth for Public Clients](https://medium.com/@omar.riadd/plain-pkce-is-not-pkce-how-a-downgrade-breaks-oauth-for-public-clients-51f44ea0d299?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

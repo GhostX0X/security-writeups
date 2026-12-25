@@ -1,3 +1,6 @@
+## 📅 25 December 2026
+
+- **[From Reconnaissance to Responsible Disclosure: A Web Security Research Case Study](https://medium.com/@kerollosatef2005/from-reconnaissance-to-responsible-disclosure-a-web-security-research-case-study-d28967589a37?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 21 December 2026
 
 - **[Modern Web Reconnaissance & Fingerprinting Guide: httpx vs. WhatWeb vs. VanguardHTTP](https://synthex.medium.com/modern-web-reconnaissance-fingerprinting-guide-httpx-vs-whatweb-vs-vanguardhttp-efd0eafe1988?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
