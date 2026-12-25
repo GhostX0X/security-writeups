@@ -1,3 +1,9 @@
+## 📅 24 December 2026
+
+- **[How to Detect SQL Injection and Assess Database Exposure](https://gentilsecurity.medium.com/how-to-detect-sql-injection-and-assess-database-exposure-7ed3d6486dd1?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 25 December 2026
+
+- **[SQL Injection Still Works: Modern Detection Techniques for Web Pentesters](https://nitingavhane.medium.com/sql-injection-still-works-modern-detection-techniques-for-web-pentesters-3f7017e46ce0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 
 - **[Dead on Arrival: my first SQL injection was hiding in the subdomains everyone filters out](https://z-cypher1337.medium.com/dead-on-arrival-my-first-sql-injection-was-hiding-in-the-subdomains-everyone-filters-out-8a3f63c08580?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
