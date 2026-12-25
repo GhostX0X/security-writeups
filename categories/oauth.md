@@ -1,5 +1,11 @@
 ## 📅 25 December 2026
 
+- **[PortSwigger Lab: MCP OAuth Account Takeover via Dynamic Client Registration](https://p0nther.medium.com/portswigger-lab-mcp-oauth-account-takeover-via-dynamic-client-registration-8e831c070b3f?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 25 December 2026
+
+- **[MCP Authorization After DCR: OAuth With Client ID Metadata Documents](https://medium.com/ai-agent-engineering/mcp-authorization-after-dcr-oauth-with-client-id-metadata-documents-ecf5a3ea935e?source=rss------security-5)** _(Medium Security)_
+## 📅 25 December 2026
+
 - **[Google Cloud SSRF: Stealing OAuth Tokens via GET](https://masimshahzad.medium.com/google-cloud-ssrf-stealing-oauth-tokens-via-get-37f55048d780?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 

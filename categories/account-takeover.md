@@ -1,5 +1,8 @@
 ## 📅 25 December 2026
 
+- **[PortSwigger Lab: MCP OAuth Account Takeover via Dynamic Client Registration](https://p0nther.medium.com/portswigger-lab-mcp-oauth-account-takeover-via-dynamic-client-registration-8e831c070b3f?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 25 December 2026
+
 - **[HackerOne Account Takeover via SCIM Provisioning](https://masimshahzad.medium.com/hackerone-account-takeover-via-scim-provisioning-8639ca78d73f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 23 December 2026
 
