@@ -1,3 +1,6 @@
+## 📅 26 December 2026
+
+- **[Anthropic’s AI Scanner Is Now Your Competition in Open Source](https://meetcyber.net/anthropics-ai-scanner-is-now-your-competition-in-open-source-8e61234acc80?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 24 December 2026
 
 - **[PlayStation Now RCE: Local WebSocket Origin Flaw](https://masimshahzad.medium.com/playstation-now-rce-local-websocket-origin-flaw-f5939a12db7e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
