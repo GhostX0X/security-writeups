@@ -1,3 +1,6 @@
+## 📅 26 December 2026
+
+- **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 25 December 2026
 
 - **[Google Cloud SSRF: Stealing OAuth Tokens via GET](https://masimshahzad.medium.com/google-cloud-ssrf-stealing-oauth-tokens-via-get-37f55048d780?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

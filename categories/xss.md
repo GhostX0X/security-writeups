@@ -1,3 +1,6 @@
+## 📅 26 December 2026
+
+- **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 24 December 2026
 
 - **[XSS in 2027: Reflected, Stored and DOM-Based Attacks With a Testing Methodology](https://nitingavhane.medium.com/xss-in-2027-reflected-stored-and-dom-based-attacks-with-a-testing-methodology-643c956c9d19?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

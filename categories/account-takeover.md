@@ -1,5 +1,8 @@
 ## 📅 26 December 2026
 
+- **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 26 December 2026
+
 - **[How to Test JWT Authentication for the Mistakes That Still Lead to Account Takeover](https://systemweakness.com/how-to-test-jwt-authentication-for-the-mistakes-that-still-lead-to-account-takeover-953929f24e58?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 25 December 2026
 

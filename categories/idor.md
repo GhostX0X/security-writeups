@@ -1,3 +1,9 @@
+## 📅 26 December 2026
+
+- **[From 401 to Critical IDOR Without Payload or type one code](https://medium.com/@zodiak0x6/from-401-to-critical-idor-without-payload-or-type-one-code-4554024e2207?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 26 December 2026
+
+- **[From 401 to Critical IDOR Without Payload or type one code](https://medium.com/@zodiak0x6/from-401-to-critical-idor-without-payload-or-type-one-code-4554024e2207?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 24 December 2026
 
 - **[Day 1 : Understanding and Testing BOLA (IDOR)](https://medium.com/@pastinsecondssss/day-1-understanding-and-testing-bola-idor-3947025fb79d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

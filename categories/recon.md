@@ -1,3 +1,6 @@
+## 📅 26 December 2026
+
+- **[Beyond Directories: A Practical Guide to Mapping and Reconning Modern Web APIs (REST, SOAP &…](https://0rca3.medium.com/beyond-directories-a-practical-guide-to-mapping-and-reconning-modern-web-apis-rest-soap-c3473bf8b589?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 25 December 2026
 
 - **[From Reconnaissance to Responsible Disclosure: A Web Security Research Case Study](https://medium.com/@kerollosatef2005/from-reconnaissance-to-responsible-disclosure-a-web-security-research-case-study-d28967589a37?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

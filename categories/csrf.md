@@ -1,3 +1,6 @@
+## 📅 26 December 2026
+
+- **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 16 December 2026
 
 - **[I Solved All 11 PortSwigger CSRF Labs Using Caido (No Burp Suite)](https://medium.com/@muhammad-ayan-cyber/i-solved-all-11-portswigger-csrf-labs-using-caido-no-burp-suite-7cb689ff31bc?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
