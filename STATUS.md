@@ -1,10 +1,10 @@
 # 📊 Status
 
-Last updated: 2026-12-27 12:20:24.317532 UTC
+Last updated: 2026-12-27 21:40:42.073331 UTC
 
-- xss: 3
-- csrf: 3
-- idor: 2
-- ssrf: 1
-- account-takeover: 2
+- xss: 5
+- rce: 1
+- csrf: 1
+- account-takeover: 3
+- idor: 1
 - oauth: 1

@@ -1,3 +1,12 @@
+## 📅 27 December 2026
+
+- **[One Click Was Enough: From Reflected XSS to Account Takeover](https://medium.com/@mohammadnavidatayee/one-click-was-enough-from-reflected-xss-to-account-takeover-297daf6bb58f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 27 December 2026
+
+- **[The Footer Trick: Finding an XSS on a Third-Party Domain](https://medium.com/@mohammadnavidatayee/the-footer-trick-finding-an-xss-on-a-third-party-domain-125d0a095f5b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 27 December 2026
+
+- **[The Manager Who Became Admin: Chaining a Stored XSS, a CSRF Bypass, and a CSP Gap into Full Org…](https://medium.com/@tr0j3n155/the-manager-who-became-admin-chaining-a-stored-xss-a-csrf-bypass-and-a-csp-gap-into-full-org-01ef1e00b8b9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 26 December 2026
 
 - **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

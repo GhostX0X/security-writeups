@@ -1,3 +1,9 @@
+## 📅 27 December 2026
+
+- **[Men Claude’ga 8 ta haqiqiy dasturiy xatolik hisobotini berdim.](https://medium.com/@cyberstudy/men-claudega-8-ta-haqiqiy-dasturiy-xatolik-hisobotini-berdim-522d8a0a78bf?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 27 December 2026
+
+- **[One Click Was Enough: From Reflected XSS to Account Takeover](https://medium.com/@mohammadnavidatayee/one-click-was-enough-from-reflected-xss-to-account-takeover-297daf6bb58f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 26 December 2026
 
 - **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

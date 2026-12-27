@@ -1,5 +1,8 @@
 ## 📅 27 December 2026
 
+- **[The Manager Who Became Admin: Chaining a Stored XSS, a CSRF Bypass, and a CSP Gap into Full Org…](https://medium.com/@tr0j3n155/the-manager-who-became-admin-chaining-a-stored-xss-a-csrf-bypass-and-a-csp-gap-into-full-org-01ef1e00b8b9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 27 December 2026
+
 - **[Day 3 — Practicing Cross-Site Request Forgery (CSRF)](https://medium.com/@pastinsecondssss/day-3-practicing-cross-site-request-forgery-csrf-90ecd702f049?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 December 2026
 

@@ -1,3 +1,6 @@
+## 📅 27 December 2026
+
+- **[I Built a Security Test Harness That Checks Rust Libraries for Resource Exhaustion and Unsafe Input…](https://medium.com/rustaceans/i-built-a-security-test-harness-that-checks-rust-libraries-for-resource-exhaustion-and-unsafe-input-d68f9cf23557?source=rss------security-5)** _(Medium Security)_
 ## 📅 26 December 2026
 
 - **[Anthropic’s AI Scanner Is Now Your Competition in Open Source](https://meetcyber.net/anthropics-ai-scanner-is-now-your-competition-in-open-source-8e61234acc80?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
