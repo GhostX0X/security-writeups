@@ -1,3 +1,9 @@
+## 📅 27 December 2026
+
+- **[Day 3 — Practicing Cross-Site Request Forgery (CSRF)](https://medium.com/@pastinsecondssss/day-3-practicing-cross-site-request-forgery-csrf-90ecd702f049?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 27 December 2026
+
+- **[Day 3 — Practicing Cross-Site Request Forgery (CSRF)](https://medium.com/@pastinsecondssss/day-3-practicing-cross-site-request-forgery-csrf-90ecd702f049?source=rss------security-5)** _(Medium Security)_
 ## 📅 26 December 2026
 
 - **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
