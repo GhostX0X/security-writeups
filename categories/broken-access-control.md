@@ -1,3 +1,6 @@
+## 📅 28 December 2026
+
+- **[A Paid Membership Is Just Another Mailing List: Broken Access Control Through a Shared Group ID](https://medium.com/@zyadatef2462003/a-paid-membership-is-just-another-mailing-list-broken-access-control-through-a-shared-group-id-5c5354521d16?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 25 December 2026
 
 - **[I Found a High-Severity Access Control Bug in a Banking Platform — And Earned a $1,000 Bounty](https://medium.com/@mihad0x1/i-found-a-high-severity-access-control-bug-in-a-banking-platform-and-earned-a-1-000-bounty-97c58df842eb?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

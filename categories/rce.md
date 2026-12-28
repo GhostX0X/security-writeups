@@ -1,3 +1,6 @@
+## 📅 28 December 2026
+
+- **[I gave an AI agent an open-source repo. It found a critical bug.](https://medium.com/@sidhantchaurasiya12/i-gave-an-ai-agent-an-open-source-repo-it-found-a-critical-bug-766cfe26793a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 December 2026
 
 - **[I Built a Security Test Harness That Checks Rust Libraries for Resource Exhaustion and Unsafe Input…](https://medium.com/rustaceans/i-built-a-security-test-harness-that-checks-rust-libraries-for-resource-exhaustion-and-unsafe-input-d68f9cf23557?source=rss------security-5)** _(Medium Security)_

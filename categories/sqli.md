@@ -1,3 +1,6 @@
+## 📅 28 December 2026
+
+- **[CVE-2026–151070: One Missing Backslash, One Critical PHP SQL Injection](https://medium.com/@Darkshadow24/cve-2026-151070-one-missing-backslash-one-critical-php-sql-injection-715683349058?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 24 December 2026
 
 - **[How to Detect SQL Injection and Assess Database Exposure](https://gentilsecurity.medium.com/how-to-detect-sql-injection-and-assess-database-exposure-7ed3d6486dd1?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

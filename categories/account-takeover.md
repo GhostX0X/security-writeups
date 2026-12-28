@@ -1,3 +1,6 @@
+## 📅 28 December 2026
+
+- **[The Merge Button Isn’t a Security Boundary: Open Mercato’s GitHub Actions Incident](https://medium.com/@alexdpl76/the-merge-button-isnt-a-security-boundary-open-mercato-s-github-actions-incident-be3e706a3ecb?source=rss------security-5)** _(Medium Security)_
 ## 📅 27 December 2026
 
 - **[Men Claude’ga 8 ta haqiqiy dasturiy xatolik hisobotini berdim.](https://medium.com/@cyberstudy/men-claudega-8-ta-haqiqiy-dasturiy-xatolik-hisobotini-berdim-522d8a0a78bf?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

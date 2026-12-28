@@ -1,3 +1,6 @@
+## 📅 28 December 2026
+
+- **[Cross-Site Scripting (XSS) Through the is_verified Parameter](https://medium.com/@huseinabdo1974/cross-site-scripting-xss-through-the-is-verified-parameter-4c29d6cf52c7?source=rss------security-5)** _(Medium Security)_
 ## 📅 27 December 2026
 
 - **[One Click Was Enough: From Reflected XSS to Account Takeover](https://medium.com/@mohammadnavidatayee/one-click-was-enough-from-reflected-xss-to-account-takeover-297daf6bb58f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

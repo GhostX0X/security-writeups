@@ -1,3 +1,6 @@
+## 📅 28 December 2026
+
+- **[Building a Recon Workflow That Actually Finds Something](https://medium.com/@Realrio/building-a-recon-workflow-that-actually-finds-something-c556dd0fdc0b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 26 December 2026
 
 - **[Beyond Directories: A Practical Guide to Mapping and Reconning Modern Web APIs (REST, SOAP &…](https://0rca3.medium.com/beyond-directories-a-practical-guide-to-mapping-and-reconning-modern-web-apis-rest-soap-c3473bf8b589?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
