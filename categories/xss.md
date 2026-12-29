@@ -1,5 +1,8 @@
 ## 📅 28 December 2026
 
+- **[Triggering an Event-Driven DOM XSS: jQuery $(), hashchange, and an iframe](https://medium.com/@midoo3abed/triggering-an-event-driven-dom-xss-jquery-hashchange-and-an-iframe-84d36488d67e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 28 December 2026
+
 - **[Cross-Site Scripting (XSS) Through the is_verified Parameter](https://medium.com/@huseinabdo1974/cross-site-scripting-xss-through-the-is-verified-parameter-4c29d6cf52c7?source=rss------security-5)** _(Medium Security)_
 ## 📅 27 December 2026
 

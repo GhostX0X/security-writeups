@@ -1,5 +1,8 @@
 ## 📅 28 December 2026
 
+- **[Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap](https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 28 December 2026
+
 - **[I gave an AI agent an open-source repo. It found a critical bug.](https://medium.com/@sidhantchaurasiya12/i-gave-an-ai-agent-an-open-source-repo-it-found-a-critical-bug-766cfe26793a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 December 2026
 

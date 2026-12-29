@@ -1,3 +1,9 @@
+## 📅 28 December 2026
+
+- **[How to Find and Prove SSRF in Cloud Apps Step by Step](https://systemweakness.com/how-to-find-and-prove-ssrf-in-cloud-apps-step-by-step-7b986317b074?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 28 December 2026
+
+- **[AI-RTA Certification: From “Ask AI” to an Internal Agent Fleet: Chaining RAG Poisoning, SSRF, and…](https://medium.com/@riosimamora7/ai-rta-certification-from-ask-ai-to-an-internal-agent-fleet-chaining-rag-poisoning-ssrf-and-dd4009b0d168?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 26 December 2026
 
 - **[From Reroute to Account Takeover: How CSPT Chains Into CSRF, XSS, and SSRF](https://medium.com/@samihamoghraby/from-reroute-to-account-takeover-how-cspt-chains-into-csrf-xss-and-ssrf-ad4b221e9c4a?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
