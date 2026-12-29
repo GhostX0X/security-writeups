@@ -1,3 +1,6 @@
+## 📅 29 December 2026
+
+- **[From a Guest to an Owner: ZKBio CVSecurity RCE Exploit Chain](https://medium.com/@omar.jezi1/from-a-guest-to-an-owner-zkbio-cvsecurity-rce-exploit-chain-55294ee7d5f4?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 28 December 2026
 
 - **[Anonymous File Access Through a Salesforce GraphQL Endpoint: Finding a Guest User Permission Gap](https://medium.com/@redhunter01/anonymous-file-access-through-a-salesforce-graphql-endpoint-finding-a-guest-user-permission-gap-a282ad96ffd0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

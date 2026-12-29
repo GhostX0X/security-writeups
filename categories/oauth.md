@@ -1,3 +1,9 @@
+## 📅 29 December 2026
+
+- **[Twitter OAuth Privilege Escalation in Fleets](https://masimshahzad.medium.com/twitter-oauth-privilege-escalation-in-fleets-6f11c823eff8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 29 December 2026
+
+- **[30 Backend Security Interview Questions: OAuth, JWT, Sessions and the Bugs That Leak Customer Data](https://medium.com/engineering-playbook/backend-security-interview-questions-oauth-jwt-0bf0f8dcb50c?source=rss------security-5)** _(Medium Security)_
 ## 📅 25 December 2026
 
 - **[PortSwigger Lab: MCP OAuth Account Takeover via Dynamic Client Registration](https://p0nther.medium.com/portswigger-lab-mcp-oauth-account-takeover-via-dynamic-client-registration-8e831c070b3f?source=rss------pentesting-5)** _(Medium Pentesting)_
