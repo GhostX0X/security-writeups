@@ -1,3 +1,6 @@
+## 📅 29 December 2026
+
+- **[DAY 4: CSRF — Bypassing a Token Tied to a Non-Session Cookie](https://medium.com/@pastinsecondssss/day-4-csrf-bypassing-a-token-tied-to-a-non-session-cookie-5f2e684a7a6f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 27 December 2026
 
 - **[The Manager Who Became Admin: Chaining a Stored XSS, a CSRF Bypass, and a CSP Gap into Full Org…](https://medium.com/@tr0j3n155/the-manager-who-became-admin-chaining-a-stored-xss-a-csrf-bypass-and-a-csp-gap-into-full-org-01ef1e00b8b9?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

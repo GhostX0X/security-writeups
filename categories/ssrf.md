@@ -1,3 +1,6 @@
+## 📅 29 December 2026
+
+- **[The Server Will Fetch It for You: My SSRF Playbook](https://thexssrat.medium.com/the-server-will-fetch-it-for-you-my-ssrf-playbook-188457778b61?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 December 2026
 
 - **[How to Find and Prove SSRF in Cloud Apps Step by Step](https://systemweakness.com/how-to-find-and-prove-ssrf-in-cloud-apps-step-by-step-7b986317b074?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

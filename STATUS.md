@@ -1,7 +1,8 @@
 # 📊 Status
 
-Last updated: 2026-12-29 14:12:31.413542 UTC
+Last updated: 2026-12-29 22:56:01.809825 UTC
 
 - xss: 2
-- oauth: 2
-- rce: 1
+- ssrf: 1
+- csrf: 1
+- rce: 2

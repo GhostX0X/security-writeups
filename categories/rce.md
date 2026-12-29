@@ -1,5 +1,8 @@
 ## 📅 29 December 2026
 
+- **[Ethical Hacking Fundamentals: A Structured Cybersecurity Learning Resource](https://medium.com/@engr.m.umar.farooq1010/ethical-hacking-fundamentals-a-structured-cybersecurity-learning-resource-731f881adfe8?source=rss------pentesting-5)** _(Medium Pentesting)_
+## 📅 29 December 2026
+
 - **[From a Guest to an Owner: ZKBio CVSecurity RCE Exploit Chain](https://medium.com/@omar.jezi1/from-a-guest-to-an-owner-zkbio-cvsecurity-rce-exploit-chain-55294ee7d5f4?source=rss------pentesting-5)** _(Medium Pentesting)_
 ## 📅 28 December 2026
 
