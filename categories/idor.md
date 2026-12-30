@@ -1,3 +1,6 @@
+## 📅 30 December 2026
+
+- **[PayPal IDOR: $10,500 Business Account Access Flaw](https://masimshahzad.medium.com/paypal-idor-10-500-business-account-access-flaw-969765bb68d2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 26 December 2026
 
 - **[From 401 to Critical IDOR Without Payload or type one code](https://medium.com/@zodiak0x6/from-401-to-critical-idor-without-payload-or-type-one-code-4554024e2207?source=rss------pentesting-5)** _(Medium Pentesting)_

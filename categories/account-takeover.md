@@ -1,3 +1,9 @@
+## 📅 30 December 2026
+
+- **[Roblox Account Takeover Risk From an Abandoned Subdomain](https://masimshahzad.medium.com/roblox-account-takeover-risk-from-an-abandoned-subdomain-04ebf02907c3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 30 December 2026
+
+- **[NSPIRES (NASA) - Account Takeover via client-trusted userId in password recovery](https://infosecwriteups.com/nspires-nasa-account-takeover-via-client-trusted-userid-in-password-recovery-50f9340e42d0?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 December 2026
 
 - **[The Merge Button Isn’t a Security Boundary: Open Mercato’s GitHub Actions Incident](https://medium.com/@alexdpl76/the-merge-button-isnt-a-security-boundary-open-mercato-s-github-actions-incident-be3e706a3ecb?source=rss------security-5)** _(Medium Security)_
