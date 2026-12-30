@@ -1,5 +1,11 @@
 ## 📅 30 December 2026
 
+- **[Opened up to find the shop shutter forced? What to do that morning](https://medium.com/@teessideshutterquotes/opened-up-to-find-the-shop-shutter-forced-what-to-do-that-morning-b2bea10b8538?source=rss------security-5)** _(Medium Security)_
+## 📅 30 December 2026
+
+- **[Who Should Hold Your Users’ Logins? Three Open-Source Auth0 Alternatives Compared](https://medium.com/@i_did_my_own/who-should-hold-your-users-logins-three-open-source-auth0-alternatives-compared-40872ebd5195?source=rss------security-5)** _(Medium Security)_
+## 📅 30 December 2026
+
 - **[From a File Write to Full RCE: A Bug Chain Writeup](https://zoidsec.medium.com/from-a-file-write-to-full-rce-a-bug-chain-writeup-1977406710e8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 December 2026
 

@@ -1,3 +1,6 @@
+## 📅 30 December 2026
+
+- **[How CSRF Works — and Why SameSite Cookies Are Not Enough on Their Own](https://medium.com/@jackbug/how-csrf-works-and-why-samesite-cookies-are-not-enough-on-their-own-f423e283eaab?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 December 2026
 
 - **[DAY 4: CSRF — Bypassing a Token Tied to a Non-Session Cookie](https://medium.com/@pastinsecondssss/day-4-csrf-bypassing-a-token-tied-to-a-non-session-cookie-5f2e684a7a6f?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

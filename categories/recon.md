@@ -1,3 +1,6 @@
+## 📅 30 December 2026
+
+- **[ARTEX AUTOAR: Automate Bug Bounty Reconnaissance & Security Testing!](https://medium.com/@pentesterclubpvtltd/artex-autoar-automate-bug-bounty-reconnaissance-security-testing-562e141c1c43?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 December 2026
 
 - **[Building a Recon Workflow That Actually Finds Something](https://medium.com/@Realrio/building-a-recon-workflow-that-actually-finds-something-c556dd0fdc0b?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

@@ -1,3 +1,6 @@
+## 📅 30 December 2026
+
+- **[Broken Access Control: Admin Report Accessible After Role Change](https://medium.com/@hawkeye69669/broken-access-control-admin-report-accessible-after-role-change-4d1ac9628e6d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 December 2026
 
 - **[A Paid Membership Is Just Another Mailing List: Broken Access Control Through a Shared Group ID](https://medium.com/@zyadatef2462003/a-paid-membership-is-just-another-mailing-list-broken-access-control-through-a-shared-group-id-5c5354521d16?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
