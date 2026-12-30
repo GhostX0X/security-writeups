@@ -1,3 +1,6 @@
+## 📅 30 December 2026
+
+- **[From a File Write to Full RCE: A Bug Chain Writeup](https://zoidsec.medium.com/from-a-file-write-to-full-rce-a-bug-chain-writeup-1977406710e8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 December 2026
 
 - **[Ethical Hacking Fundamentals: A Structured Cybersecurity Learning Resource](https://medium.com/@engr.m.umar.farooq1010/ethical-hacking-fundamentals-a-structured-cybersecurity-learning-resource-731f881adfe8?source=rss------pentesting-5)** _(Medium Pentesting)_
