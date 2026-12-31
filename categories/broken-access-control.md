@@ -1,3 +1,6 @@
+## 📅 31 December 2026
+
+- **[How I Used a Legitimate Feature to Bypass Access Controls](https://medium.com/@marwanelshamy/how-i-used-a-legitimate-feature-to-bypass-access-controls-0da6ec6e0565?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 December 2026
 
 - **[Broken Access Control: Admin Report Accessible After Role Change](https://medium.com/@hawkeye69669/broken-access-control-admin-report-accessible-after-role-change-4d1ac9628e6d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
