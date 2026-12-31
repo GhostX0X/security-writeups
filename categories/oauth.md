@@ -1,3 +1,6 @@
+## 📅 31 December 2026
+
+- **[One-Click Account Takeover Through an OAuth Callback Validation Bypass](https://medium.com/@redhunter01/one-click-account-takeover-through-an-oauth-callback-validation-bypass-86259f848cf3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 December 2026
 
 - **[Twitter OAuth Privilege Escalation in Fleets](https://masimshahzad.medium.com/twitter-oauth-privilege-escalation-in-fleets-6f11c823eff8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

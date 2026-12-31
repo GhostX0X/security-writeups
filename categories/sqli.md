@@ -1,3 +1,6 @@
+## 📅 31 December 2026
+
+- **[SQL Injection Explained: One Quote, Full Login Bypass](https://medium.com/@ph620095/sql-injection-explained-one-quote-full-login-bypass-a6d1b463fb2c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 December 2026
 
 - **[CVE-2026–151070: One Missing Backslash, One Critical PHP SQL Injection](https://medium.com/@Darkshadow24/cve-2026-151070-one-missing-backslash-one-critical-php-sql-injection-715683349058?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

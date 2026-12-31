@@ -1,3 +1,6 @@
+## 📅 31 December 2026
+
+- **[One-Click Account Takeover Through an OAuth Callback Validation Bypass](https://medium.com/@redhunter01/one-click-account-takeover-through-an-oauth-callback-validation-bypass-86259f848cf3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 December 2026
 
 - **[Roblox Account Takeover Risk From an Abandoned Subdomain](https://masimshahzad.medium.com/roblox-account-takeover-risk-from-an-abandoned-subdomain-04ebf02907c3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
