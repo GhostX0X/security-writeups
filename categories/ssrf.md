@@ -1,3 +1,6 @@
+## 📅 31 December 2026
+
+- **[How SSRF Actually Reaches Cloud Metadata (And 4 Defenses That Hold)](https://medium.com/@kreggscode/how-ssrf-actually-reaches-cloud-metadata-and-4-defenses-that-hold-65b4cdb511c5?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 29 December 2026
 
 - **[The Server Will Fetch It for You: My SSRF Playbook](https://thexssrat.medium.com/the-server-will-fetch-it-for-you-my-ssrf-playbook-188457778b61?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

@@ -1,3 +1,9 @@
+## 📅 31 December 2026
+
+- **[Stored XSS via Tab-Obfuscated javascript: URI in Rich-Text Comments](https://medium.com/@mahmoudelhadidy2003/stored-xss-via-tab-obfuscated-javascript-uri-in-rich-text-comments-c09abd3c666d?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 31 December 2026
+
+- **[How I found Reflected XSS in search result page and make it fire without user-interaction](https://medium.com/@abdalla_M/how-i-found-reflected-xss-in-search-result-page-and-make-it-fire-without-user-interaction-cbcbd606a4de?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 28 December 2026
 
 - **[Triggering an Event-Driven DOM XSS: jQuery $(), hashchange, and an iframe](https://medium.com/@midoo3abed/triggering-an-event-driven-dom-xss-jquery-hashchange-and-an-iframe-84d36488d67e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
