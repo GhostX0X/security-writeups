@@ -1,3 +1,9 @@
+## 📅 01 January 2027
+
+- **[Day 1/300 — PortSwigger SQLi: WHERE Clause Allowing Retrieval of Hidden Data](https://medium.com/@mr_un533n/day-1-300-portswigger-sqli-where-clause-allowing-retrieval-of-hidden-data-6777c66ef9ca?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 01 January 2027
+
+- **[Types of SQL Injection: In-Band, Blind and Out-of-Band](https://medium.com/@ph620095/types-of-sql-injection-in-band-blind-and-out-of-band-762ab7473521?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 31 December 2026
 
 - **[SQL Injection Explained: One Quote, Full Login Bypass](https://medium.com/@ph620095/sql-injection-explained-one-quote-full-login-bypass-a6d1b463fb2c?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

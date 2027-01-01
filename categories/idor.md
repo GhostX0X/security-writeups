@@ -1,3 +1,6 @@
+## 📅 01 January 2027
+
+- **[Mastering IDOR: From One Small Number to Full Account Takeover — 29 Methods Explained](https://santhosh-adiga-u.medium.com/mastering-idor-from-one-small-number-to-full-account-takeover-29-methods-explained-9ef387ae6949?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 December 2026
 
 - **[PayPal IDOR: $10,500 Business Account Access Flaw](https://masimshahzad.medium.com/paypal-idor-10-500-business-account-access-flaw-969765bb68d2?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
