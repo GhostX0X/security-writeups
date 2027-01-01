@@ -1,3 +1,9 @@
+## 📅 01 January 2027
+
+- **[9 Open-Source Tools to Practise Web, API and Cloud Hacking Legally in 2027](https://medium.com/@msbj/practise-hacking-legally-open-source-vulnerable-labs-ddc288c4fc22?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
+## 📅 01 January 2027
+
+- **[A Hidden Field, a Legacy Formatter, and a Remote Shell: Anatomy of a MagicAjax.NET RCE](https://medium.com/@joaopedrorpaiva/a-hidden-field-a-legacy-formatter-and-a-remote-shell-anatomy-of-a-magicajax-net-rce-9b8364d0ae87?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 December 2026
 
 - **[Opened up to find the shop shutter forced? What to do that morning](https://medium.com/@teessideshutterquotes/opened-up-to-find-the-shop-shutter-forced-what-to-do-that-morning-b2bea10b8538?source=rss------security-5)** _(Medium Security)_

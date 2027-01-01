@@ -1,3 +1,6 @@
+## 📅 01 January 2027
+
+- **[Recon Methodology for Bug Bounty Hunters: Finding Attack Surface Others Miss](https://nitingavhane.medium.com/recon-methodology-for-bug-bounty-hunters-finding-attack-surface-others-miss-8a54a536551e?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 30 December 2026
 
 - **[ARTEX AUTOAR: Automate Bug Bounty Reconnaissance & Security Testing!](https://medium.com/@pentesterclubpvtltd/artex-autoar-automate-bug-bounty-reconnaissance-security-testing-562e141c1c43?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

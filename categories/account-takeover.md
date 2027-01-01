@@ -1,3 +1,6 @@
+## 📅 01 January 2027
+
+- **[A Hidden Field, a Legacy Formatter, and a Remote Shell: Anatomy of a MagicAjax.NET RCE](https://medium.com/@joaopedrorpaiva/a-hidden-field-a-legacy-formatter-and-a-remote-shell-anatomy-of-a-magicajax-net-rce-9b8364d0ae87?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 31 December 2026
 
 - **[One-Click Account Takeover Through an OAuth Callback Validation Bypass](https://medium.com/@redhunter01/one-click-account-takeover-through-an-oauth-callback-validation-bypass-86259f848cf3?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
