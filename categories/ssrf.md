@@ -1,3 +1,6 @@
+## 📅 01 January 2027
+
+- **[Advanced SSRF Detection: Finding the Server-Side Requests Nobody Tested](https://medium.com/@shadyfarouk1986/advanced-ssrf-detection-finding-the-server-side-requests-nobody-tested-978d95a11df8?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 31 December 2026
 
 - **[How SSRF Actually Reaches Cloud Metadata (And 4 Defenses That Hold)](https://medium.com/@kreggscode/how-ssrf-actually-reaches-cloud-metadata-and-4-defenses-that-hold-65b4cdb511c5?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_

@@ -1,5 +1,8 @@
 ## 📅 01 January 2027
 
+- **[Vörwatch 0.17.0: From Watching Your Server to Reading Your Code (Open Source)](https://medium.com/@vektormemory/v%C3%B6rwatch-0-17-0-from-watching-your-server-to-reading-your-code-88b481ecaaca?source=rss------security-5)** _(Medium Security)_
+## 📅 01 January 2027
+
 - **[9 Open-Source Tools to Practise Web, API and Cloud Hacking Legally in 2027](https://medium.com/@msbj/practise-hacking-legally-open-source-vulnerable-labs-ddc288c4fc22?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 01 January 2027
 
