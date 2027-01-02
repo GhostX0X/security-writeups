@@ -1,3 +1,6 @@
+## 📅 02 January 2027
+
+- **[Day 2/300 — PortSwigger Lab2:SQL injection vulnerability allowing login bypass](https://medium.com/@mr_un533n/day-2-300-portswigger-lab2-sql-injection-vulnerability-allowing-login-bypass-c25c62bd90aa?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
 ## 📅 01 January 2027
 
 - **[Day 1/300 — PortSwigger SQLi: WHERE Clause Allowing Retrieval of Hidden Data](https://medium.com/@mr_un533n/day-1-300-portswigger-sqli-where-clause-allowing-retrieval-of-hidden-data-6777c66ef9ca?source=rss------bug_bounty-5)** _(Medium Bug Bounty)_
