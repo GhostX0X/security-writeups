@@ -1,3 +1,6 @@
+## 📅 02 January 2027
+
+- **[From Alerts to Verified Merges: Designing Patchloop, an Open-Source Vulnerability Remediation…](https://medium.com/@hermannpoilpre/from-alerts-to-verified-merges-designing-patchloop-an-open-source-vulnerability-remediation-e278d66d4630?source=rss------security-5)** _(Medium Security)_
 ## 📅 01 January 2027
 
 - **[Vörwatch 0.17.0: From Watching Your Server to Reading Your Code (Open Source)](https://medium.com/@vektormemory/v%C3%B6rwatch-0-17-0-from-watching-your-server-to-reading-your-code-88b481ecaaca?source=rss------security-5)** _(Medium Security)_
